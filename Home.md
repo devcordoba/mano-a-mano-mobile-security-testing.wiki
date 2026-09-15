@@ -6,15 +6,6 @@ Las organizaciones podrán publicar oportunidades, gestionar postulaciones y com
 
 Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto como la planificación y seguimiento de los Sprints, las ceremonias Scrum, las pruebas, las decisiones de ciberseguridad y los incrementos realizados durante el desarrollo de la aplicación.
 
-
-### El sistema se encuentra compuesto por los siguientes componentes principales:
-
-1. **Aplicación móvil Android:** Interfaz de usuario, navegación entre pantallas, visualización y gestión de las funcionalidades disponibles para los usuarios.
-
-2. **API REST – Backend Django:** Proporciona los servicios necesarios para la aplicación móvil, gestionando la lógica de negocio, autenticación, autorización, acceso a los datos y operaciones CRUD.
-
-3. **Base de datos:** Almacena la información persistente del sistema, incluyendo usuarios, organizaciones, oportunidades de voluntariado y postulaciones.
-
 ---
 
 ## Equipo de desarrollo
@@ -113,26 +104,30 @@ Los resultados de esta etapa se encuentran documentados en:
 
 **Objetivo:** Desarrollar la base de la aplicación móvil, implementando la estructura inicial del proyecto, las interfaces, la identidad visual y la navegación entre las distintas pantallas.
 
-## Alcance
+---
 
-### Aplicación móvil
+## Descripción
 
-Durante este Sprint se desarrollan:
+Durante este Sprint se desarrolló el **incremento inicial de Mano a Mano**, estableciendo la estructura sobre la cual se desarrollarán las funcionalidades completas de la aplicación durante el Sprint 2.
 
-- Estructura base de la aplicación Android.
-- Splash.
-- Login.
-- Registro.
-- Pantalla principal.
-- Visualización de oportunidades mediante datos de ejemplo.
-- Pantalla de detalle.
-- Pantalla de contacto.
-- Navegación entre las diferentes `Activities`.
-- Retorno desde las Activities secundarias.
-- Transferencia de información entre Activities.
-- Identidad visual y criterios de diseño.
+El trabajo se centró principalmente en la construcción de la interfaz y la experiencia de navegación de la aplicación, dejando preparada la estructura necesaria para incorporar posteriormente la comunicación con el backend, la persistencia de datos y las funcionalidades **CRUD**.
 
-La integración funcional entre la aplicación móvil y la API corresponde al incremento posterior.
+## Alcance del Sprint
+
+Durante el Sprint 1 se realizaron las siguientes actividades:
+
+### Estructura de la aplicación
+
+
+- Creación y configuración inicial del proyecto Android.
+- Configuración del identificador y nombre de la aplicación.
+- Creación e implementación de las principales `Activities`.
+- Desarrollo de los layouts correspondientes a las diferentes pantallas.
+- Organización de los recursos y componentes utilizados por la aplicación.
+- Incorporación de los recursos gráficos definidos para el proyecto.
+- Implementación de la estructura de navegación entre las pantallas.
+- Implementación del traspaso de información entre `Activities`.
+- Verificación de compilación y ejecución de la aplicación.
 
 ### Testing
 
@@ -160,45 +155,6 @@ Durante este Sprint se establece la base de seguridad del proyecto:
 - Consideración de HTTPS/TLS.
 - Definición de criterios de auditoría.
 
-La implementación funcional de autenticación y autorización corresponde al Sprint 2.
-
----
-
-## Product Backlog comprometido para Sprint 1
-
-| ID | Historia de Usuario | Puntos |
-|---|---|---:|
-| US01 | Configurar la base de la aplicación móvil | 3 |
-| US02 | Presentar interfaces de autenticación y registro | 3 |
-| US03 | Explorar catálogo y consultar detalle de oportunidades | 5 |
-| US04 | Consultar información de contacto institucional | 3 |
-| US05 | Gestionar el flujo global de navegación | 5 |
-| **Total** | | **19** |
-
-Estas Historias de Usuario constituyen el **Sprint Backlog de Sprint 1** y se encuentran descompuestas en sus correspondientes tareas técnicas dentro de GitHub.
-
-## Descripción
-
-Durante este Sprint se desarrolló el **incremento inicial de Mano a Mano**, estableciendo la estructura sobre la cual se desarrollarán las funcionalidades completas de la aplicación durante el Sprint 2.
-
-El trabajo se centró principalmente en la construcción de la interfaz y la experiencia de navegación de la aplicación, dejando preparada la estructura necesaria para incorporar posteriormente la comunicación con el backend, la persistencia de datos y las funcionalidades **CRUD**.
-
-## Alcance del Sprint
-
-Durante el Sprint 1 se realizaron las siguientes actividades:
-
-### Estructura de la aplicación
-
-
-- Creación y configuración inicial del proyecto Android.
-- Configuración del identificador y nombre de la aplicación.
-- Creación e implementación de las principales `Activities`.
-- Desarrollo de los layouts correspondientes a las diferentes pantallas.
-- Organización de los recursos y componentes utilizados por la aplicación.
-- Incorporación de los recursos gráficos definidos para el proyecto.
-- Implementación de la estructura de navegación entre las pantallas.
-- Implementación del traspaso de información entre `Activities`.
-- Verificación de compilación y ejecución de la aplicación.
 
 ### Diseño e identidad visual
 
