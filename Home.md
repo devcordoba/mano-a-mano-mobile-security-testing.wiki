@@ -258,61 +258,145 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ---
 
-# Daily
+## Daily
 
-Las reuniones Daily se utilizaron para realizar el seguimiento del avance del Sprint, identificar impedimentos y coordinar las tareas entre los integrantes del equipo.
+### Daily — 09/09/2026
 
-En cada reunión se revisó:
-
-- Trabajo realizado desde la Daily anterior.
-- Trabajo previsto para continuar.
-- Impedimentos o dificultades encontradas.
-- Coordinación entre los integrantes.
-- Estado de las Tasks del Sprint Backlog.
-
-## Registro de Dailies
-
-### Daily - [Fecha]
+**Participantes:** Equipo de desarrollo  
+**Objetivo:** Revisar el avance inicial del Sprint y coordinar las tareas de desarrollo.
 
 **Realizado:**
 
-- [Trabajo realizado durante la jornada.]
+- Configuración inicial del proyecto Android.
+- Organización de la estructura de Activities y recursos.
+- Definición de la identidad visual inicial.
+- Implementación de la pantalla `Splash`.
+- Inicio de la navegación entre pantallas.
 
 **Próximo trabajo:**
 
-- [Trabajo previsto.]
+- Implementar las pantallas `Login` y `Registro`.
+- Continuar con la estructura de navegación.
+- Ajustar los componentes visuales.
 
 **Impedimentos:**
 
-- [Impedimentos encontrados o "Sin impedimentos".]
-
-### Daily - [Fecha]
-
-**Realizado:**
-
-- [Trabajo realizado durante la jornada.]
-
-**Próximo trabajo:**
-
-- [Trabajo previsto.]
-
-**Impedimentos:**
-
-- [Impedimentos encontrados o "Sin impedimentos".]
-
-> Agregar aquí las demás Dailies realizadas durante el Sprint.
+- Sin impedimentos.
 
 ---
 
-# Review
+### Daily — 10/09/2026
+
+**Participantes:** Equipo de desarrollo  
+**Objetivo:** Revisar el avance de las funcionalidades previstas y coordinar las tareas pendientes.
+
+**Realizado:**
+
+- Implementación de las pantallas `Login` y `Registro`.
+- Desarrollo de la pantalla principal `Main`.
+- Incorporación de datos de ejemplo.
+- Ajustes de diseño y distribución de componentes.
+
+**Próximo trabajo:**
+
+- Implementar la pantalla `Detalle`.
+- Implementar la pantalla `Contacto`.
+- Completar la navegación entre las Activities.
+
+**Impedimentos:**
+
+- Sin impedimentos.
+
+---
+
+### Daily — 11/09/2026
+
+**Participantes:** Equipo de desarrollo  
+**Objetivo:** Verificar el avance de las pantallas restantes y de la navegación.
+
+**Realizado:**
+
+- Implementación de las pantallas `Detalle` y `Contacto`.
+- Integración de la navegación entre las distintas Activities.
+- Implementación del traspaso de información entre pantallas.
+- Corrección de detalles visuales.
+
+**Próximo trabajo:**
+
+- Realizar pruebas funcionales de navegación.
+- Corregir errores detectados.
+- Preparar el incremento para la Review.
+
+**Impedimentos:**
+
+- Se requirieron ajustes menores en la navegación y organización de las Activities.
+
+---
+
+### Daily — 12/09/2026
+
+**Participantes:** Equipo de desarrollo  
+**Objetivo:** Validar el incremento desarrollado y detectar errores pendientes.
+
+**Realizado:**
+
+- Finalización de las funcionalidades previstas para el Sprint 1.
+- Pruebas de navegación entre pantallas.
+- Verificación de los principales recorridos de usuario.
+- Corrección de errores menores.
+
+**Próximo trabajo:**
+
+- Preparar las evidencias del Sprint.
+- Revisar la documentación.
+- Preparar la presentación del incremento.
+
+**Impedimentos:**
+
+- Sin impedimentos.
+
+---
+
+### Daily — 13/09/2026
+
+**Participantes:** Equipo de desarrollo  
+**Objetivo:** Preparar el cierre del Sprint y las actividades de Review y Retrospective.
+
+**Realizado:**
+
+- Revisión general del incremento.
+- Preparación de capturas y video.
+- Organización de la documentación.
+- Revisión de tareas pendientes.
+- Identificación de mejoras para el siguiente Sprint.
+
+**Próximo trabajo:**
+
+- Presentar el incremento durante la Sprint Review.
+- Realizar la Retrospective.
+- Definir acciones de mejora para el Sprint 2.
+
+**Impedimentos:**
+
+- Sin impedimentos.
+
+---
+
+# Sprint Review
+
+**Sprint:** Sprint 1  
+**Participantes:** Equipo de desarrollo 
+**Fecha:** 14/09/2026 
+**Duración:** 45'  
+**Modalidad:** Virtual
 
 ## Objetivo
 
-La Sprint Review tuvo como objetivo presentar el incremento desarrollado durante el Sprint 1 y verificar el cumplimiento del alcance definido.
+La Sprint Review tuvo como objetivo inspeccionar el incremento desarrollado durante el Sprint 1, validar el cumplimiento del alcance establecido y recoger observaciones para orientar el desarrollo del siguiente Sprint.
 
 ## Incremento presentado
 
-Durante la Review se presentó la versión de la aplicación correspondiente al Sprint 1, incluyendo:
+Durante la Review se presentó la versión funcional correspondiente al Sprint 1, incluyendo:
 
 - Pantalla `Splash`.
 - Pantalla `Login`.
@@ -323,56 +407,85 @@ Durante la Review se presentó la versión de la aplicación correspondiente al 
 - Navegación entre las diferentes pantallas.
 - Regreso entre `Activities`.
 - Traspaso de información entre pantallas.
-- Identidad visual definida.
-- Datos de ejemplo utilizados para representar las oportunidades.
+- Identidad visual de la aplicación.
+- Datos de ejemplo para representar las oportunidades de voluntariado.
 
-## Resultado
+## Validación
 
-El incremento permitió demostrar la estructura visual y navegable de la aplicación y dejó preparada la base para la incorporación de las funcionalidades correspondientes al Sprint 2.
+Se verificaron los principales recorridos de navegación de la aplicación y el funcionamiento de las pantallas incluidas dentro del alcance del Sprint.
+
+El incremento cumplió con el objetivo establecido para esta etapa, proporcionando una base funcional sobre la cual continuar el desarrollo.
+
+## Feedback recibido
+
+Durante la Review se analizaron aspectos relacionados con:
+
+- Navegación y experiencia de usuario.
+- Organización de las pantallas.
+- Consistencia visual.
+- Funcionalidades pendientes.
+- Próximos pasos de desarrollo y pruebas.
+
+## Decisiones y acuerdos
+
+Como resultado de la Review, se acordó continuar con el desarrollo de las funcionalidades previstas para el Sprint 2, incorporando progresivamente la integración con los servicios correspondientes y las pruebas funcionales y de seguridad.
 
 ## Evidencias
 
-Se incorporan como evidencias:
-
 - Capturas de las principales pantallas.
 - Video de recorrido de la aplicación.
-- [Enlace al video, si corresponde.]
-
-## Observaciones
-
-[Registrar aquí las observaciones o comentarios recibidos durante la Review.]
+- Repositorio del proyecto.
+- Documentación correspondiente al Sprint.
 
 ---
 
-# Retrospective
+# Sprint Retrospective
+
+**Sprint:** Sprint 1  
+**Participantes:** Equipo de desarrollo  
+**Fecha:** 15/09/2026
+**Duración:** 30'
+**Modalidad:** Virtual
 
 ## Objetivo
 
-La Retrospective tuvo como objetivo analizar el desarrollo del Sprint 1, identificar aspectos positivos, dificultades encontradas y oportunidades de mejora para el siguiente Sprint.
+La Retrospective tuvo como objetivo analizar el desarrollo del Sprint 1, identificar prácticas que funcionaron correctamente, detectar dificultades y establecer acciones concretas de mejora para el siguiente Sprint.
 
-## Aspectos positivos
+## ¿Qué funcionó bien?
 
 - Se logró establecer la estructura inicial de la aplicación.
 - Se implementaron las principales pantallas previstas.
 - Se definió una identidad visual común.
-- Se implementó la navegación entre las diferentes `Activities`.
-- Se dejó preparada la estructura para continuar con la integración del backend.
+- Se implementó la navegación entre las diferentes Activities.
+- Se realizaron pruebas sobre los principales recorridos de la aplicación.
+- Se generaron evidencias del trabajo realizado.
+- Se estableció una base adecuada para continuar el desarrollo.
 
-## Aspectos a mejorar
+## ¿Qué se puede mejorar?
 
-- [Aspecto identificado por el equipo.]
-- [Aspecto identificado por el equipo.]
-- [Aspecto identificado por el equipo.]
+- Mejorar la estimación y distribución de las tareas.
+- Realizar pruebas de manera más temprana durante el desarrollo.
+- Mantener actualizada la documentación durante todo el Sprint.
+- Mejorar la coordinación entre desarrollo, testing y documentación.
+- Definir criterios de aceptación más claros antes de comenzar cada funcionalidad.
 
-## Acciones para Sprint 2
+## Acciones de mejora
 
-A partir de lo observado durante el Sprint 1, se establecieron las siguientes acciones de mejora:
+Para el Sprint 2 se establecieron las siguientes acciones:
 
-- [Acción de mejora.]
-- [Acción de mejora.]
-- [Acción de mejora.]
+| Acción | Responsable | Prioridad |
+|---|---|---|
+| Mejorar la planificación de tareas | Equipo | Alta |
+| Incorporar pruebas durante el desarrollo | Equipo de testing/desarrollo | Alta |
+| Mantener actualizada la documentación | Equipo | Media |
+| Definir criterios de aceptación antes de implementar | Equipo | Alta |
+| Incorporar progresivamente pruebas de seguridad | Equipo de seguridad/testing | Alta |
 
----
+## Resultado de la Retrospective
+
+El equipo identificó como principal objetivo para el Sprint 2 mejorar la coordinación entre desarrollo, testing y documentación, incorporando las pruebas de manera progresiva y evitando concentrarlas al final del Sprint.
+
+Las acciones definidas serán utilizadas como referencia durante la planificación y ejecución del Sprint 2.
 
 
 # Evidencias generales del Sprint
