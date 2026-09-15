@@ -7,6 +7,7 @@ Las organizaciones podrán publicar oportunidades, gestionar postulaciones y com
 Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto como la planificación y seguimiento de los Sprints, las ceremonias Scrum, las pruebas, las decisiones de ciberseguridad y los incrementos realizados durante el desarrollo de la aplicación.
 
 
+
 ## Alcance del sistema
 
 El sistema contempla las siguientes funcionalidades principales:
@@ -70,7 +71,8 @@ El sistema no contempla, dentro del alcance definido para este proyecto:
 - Funcionalidades que no estén contempladas en los requerimientos establecidos para el proyecto.
 
 
-El sistema se encuentra compuesto por los siguientes componentes principales:
+
+### El sistema se encuentra compuesto por los siguientes componentes principales:
 
 1. **Aplicación móvil Android:** Interfaz de usuario, navegación entre pantallas, visualización y gestión de las funcionalidades disponibles para los usuarios.
 
@@ -362,7 +364,7 @@ Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
 - Evidencias del traspaso de información entre `Activities`:
 - Video de recorrido de la aplicación:
 - Testing: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
-- Documentación de las decisiones de ciberseguridad: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
+- Documentación de las decisiones de ciberseguridad: [Ir a apartado Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
 - Issues y Tasks correspondientes al trabajo realizado: [Tablero Kanban](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/projects)
 
 ## Estado del Sprint
