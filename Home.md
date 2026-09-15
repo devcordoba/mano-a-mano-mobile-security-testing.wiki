@@ -258,7 +258,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ---
 
-## Daily
+# Daily
 
 ### Daily - 09/09/2026
 
