@@ -88,7 +88,7 @@ El sistema no contempla, dentro del alcance definido para este proyecto:
 |--------|-----|
 | Lanfranco Darel Caballero | Scrum Master / Developer |
 | Gonzalo Quiroga | Product Owner / Developer |
-| Gabriel Nata | Developer |
+| Gabriel Natale | Developer |
 | Lucas Monzón | Developer |
 | Ivo Konstantinow | Developer |
 | Tomás Huespe | Developer |
