@@ -98,3 +98,182 @@ Las evidencias del incremento desarrollado se encuentran documentadas mediante l
 Las pruebas, casos de prueba y sus respectivas evidencias se encuentran documentadas en la sección **Testing**.
 
 Las decisiones y documentación relacionadas con seguridad se encuentran en la sección **Ciberseguridad**.
+
+
+# Planning
+
+## Objetivo del Sprint
+
+El objetivo definido para el Sprint 1 fue desarrollar la base de la aplicación móvil, dejando implementadas las principales interfaces, la identidad visual y la navegación necesaria para continuar posteriormente con la integración de las funcionalidades.
+
+## Trabajo seleccionado
+
+Durante la planificación se seleccionaron las User Stories correspondientes al alcance del Sprint 1:
+
+- **US01 — Implementar estructura base de la aplicación móvil.**
+- **US02 - Implementar pantallas de acceso y registro.**
+- **US03 - Implementar pantalla principal y detalle de una oportunidad.**
+- **US04 - Implementar pantalla de contacto**
+- **US05 - Implementar navegación entre Activities**
+
+Las User Stories fueron descompuestas en Tasks/Sub-Issues para organizar el trabajo necesario durante el Sprint.
+
+## Sprint Backlog
+
+El Sprint Backlog se encuentra compuesto por las User Stories y las Tasks asociadas definidas para el Sprint.
+
+Cada elemento fue gestionado mediante el repositorio del proyecto, utilizando Issues y Sub-Issues para realizar el seguimiento del trabajo.
+
+## Criterios de planificación
+
+Para la planificación se consideraron:
+
+- Alcance establecido para el Sprint 1.
+- Dependencias entre las diferentes pantallas.
+- Necesidad de implementar primero la estructura y navegación.
+- Identidad visual definida para la aplicación.
+- Requerimientos establecidos para el proyecto.
+- Trabajo necesario para dejar preparada la aplicación para el Sprint 2.
+
+## Objetivo del incremento
+
+Al finalizar el Sprint se esperaba contar con una aplicación Android navegable, con las principales pantallas implementadas, identidad visual definida y estructura preparada para incorporar posteriormente la comunicación con el backend.
+
+---
+
+# Daily
+
+Las reuniones Daily se utilizaron para realizar el seguimiento del avance del Sprint, identificar impedimentos y coordinar las tareas entre los integrantes del equipo.
+
+En cada reunión se revisó:
+
+- Trabajo realizado desde la Daily anterior.
+- Trabajo previsto para continuar.
+- Impedimentos o dificultades encontradas.
+- Coordinación entre los integrantes.
+- Estado de las Tasks del Sprint Backlog.
+
+## Registro de Dailies
+
+### Daily - [Fecha]
+
+**Realizado:**
+
+- [Trabajo realizado durante la jornada.]
+
+**Próximo trabajo:**
+
+- [Trabajo previsto.]
+
+**Impedimentos:**
+
+- [Impedimentos encontrados o "Sin impedimentos".]
+
+### Daily - [Fecha]
+
+**Realizado:**
+
+- [Trabajo realizado durante la jornada.]
+
+**Próximo trabajo:**
+
+- [Trabajo previsto.]
+
+**Impedimentos:**
+
+- [Impedimentos encontrados o "Sin impedimentos".]
+
+> Agregar aquí las demás Dailies realizadas durante el Sprint.
+
+---
+
+# Review
+
+## Objetivo
+
+La Sprint Review tuvo como objetivo presentar el incremento desarrollado durante el Sprint 1 y verificar el cumplimiento del alcance definido.
+
+## Incremento presentado
+
+Durante la Review se presentó la versión de la aplicación correspondiente al Sprint 1, incluyendo:
+
+- Pantalla `Splash`.
+- Pantalla `Login`.
+- Pantalla `Registro`.
+- Pantalla `Main`.
+- Pantalla `Detalle`.
+- Pantalla `Contacto`.
+- Navegación entre las diferentes pantallas.
+- Regreso entre `Activities`.
+- Traspaso de información entre pantallas.
+- Identidad visual definida.
+- Datos de ejemplo utilizados para representar las oportunidades.
+
+## Resultado
+
+El incremento permitió demostrar la estructura visual y navegable de la aplicación y dejó preparada la base para la incorporación de las funcionalidades correspondientes al Sprint 2.
+
+## Evidencias
+
+Se incorporan como evidencias:
+
+- Capturas de las principales pantallas.
+- Video de recorrido de la aplicación.
+- [Enlace al video, si corresponde.]
+
+## Observaciones
+
+[Registrar aquí las observaciones o comentarios recibidos durante la Review.]
+
+---
+
+# Retrospective
+
+## Objetivo
+
+La Retrospective tuvo como objetivo analizar el desarrollo del Sprint 1, identificar aspectos positivos, dificultades encontradas y oportunidades de mejora para el siguiente Sprint.
+
+## Aspectos positivos
+
+- Se logró establecer la estructura inicial de la aplicación.
+- Se implementaron las principales pantallas previstas.
+- Se definió una identidad visual común.
+- Se implementó la navegación entre las diferentes `Activities`.
+- Se dejó preparada la estructura para continuar con la integración del backend.
+
+## Aspectos a mejorar
+
+- [Aspecto identificado por el equipo.]
+- [Aspecto identificado por el equipo.]
+- [Aspecto identificado por el equipo.]
+
+## Acciones para Sprint 2
+
+A partir de lo observado durante el Sprint 1, se establecieron las siguientes acciones de mejora:
+
+- [Acción de mejora.]
+- [Acción de mejora.]
+- [Acción de mejora.]
+
+---
+
+
+# Evidencias generales del Sprint
+
+Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
+
+- Capturas de las diferentes pantallas:
+- Evidencias de navegación:
+- Evidencias del traspaso de información entre `Activities`:
+- Video de recorrido de la aplicación:
+- Testing: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
+- Documentación de las decisiones de ciberseguridad: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
+- Issues y Tasks correspondientes al trabajo realizado: [Tablero Kanban](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/projects)
+
+## Estado del Sprint
+
+**Resultado:** **Completado**
+
+**Observaciones:** Se generaron las pantallas necesarias y base sólida para implementar conexión CRUD, base de datos y una app funcional planificada para el Sprint 2.
+
+El incremento desarrollado durante este Sprint constituye la base sobre la cual se implementarán las funcionalidades completas de **Mano a Mano** durante el Sprint 2.
