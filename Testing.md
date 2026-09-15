@@ -423,9 +423,9 @@ El documento podrá ampliarse en el Sprint 2 cuando se incorporen nuevas funcion
 Los cambios deberán quedar reflejados tanto en la **Planilla de Test Cases** como en la documentación de Testing de la Wiki.
 
 
-**## PLANILLA DE TEST CASES - SPRINT 1**
+# 8. PLANILLA DE TEST CASES - SPRINT 1
 
-**## TC-01 - Visualización de la pantalla inicial.**
+TC-01 - Visualización de la pantalla inicial.
 Campo | Descripción
 -- | --
 ID | TC-01
@@ -441,7 +441,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-02 - Visualización del formulario de Login**
+TC-02 - Visualización del formulario de Login
 Campo | Descripción
 -- | --
 ID | TC-02
@@ -457,7 +457,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-03 - Acceso a la pantalla de registro**
+TC-03 - Acceso a la pantalla de registro
 Campo | Descripción
 -- | --
 ID | TC-03
@@ -473,7 +473,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-04 - Navegación entre login y usuario **
+TC-04 - Navegación entre login y usuario
 Campo | Descripción
 -- | --
 ID | TC-04
@@ -489,7 +489,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-05 - Visualización de oportunidades **
+TC-05 - Visualización de oportunidades
 Campo | Descripción
 -- | --
 ID | TC-05
@@ -505,7 +505,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | La prueba utiliza datos de ejemplo y no requiere conexión con API.
 
-**## TC-06 - Búsqueda de oportunidades**
+TC-06 - Búsqueda de oportunidades
 Campo | Descripción
 -- | --
 ID | TC-06
@@ -521,7 +521,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-07 - Acceso al detalle de oportunidad**
+TC-07 - Acceso al detalle de oportunidad
 Campo | Descripción
 -- | --
 ID | TC-07
@@ -537,7 +537,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-08 - Transferencia correcta de información al detalle**
+TC-08 - Transferencia correcta de información al detalle
 Campo | Descripción
 -- | --
 ID | TC-08
@@ -553,7 +553,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-09 - Acceso a la pantalla de contacto**
+TC-09 - Acceso a la pantalla de contacto
 Campo | Descripción
 -- | --
 ID | TC-09
@@ -569,7 +569,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-10 - Consulta de medios de contacto**
+TC-10 - Consulta de medios de contacto
 Campo | Descripción
 -- | --
 ID | TC-10
@@ -585,7 +585,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | La prueba no requiere conexión con API.
 
-**## TC-11 - Regreso desde el detalle a MAIN **
+TC-11 - Regreso desde el detalle a MAIN 
 Campo | Descripción
 -- | --
 ID | TC-11
@@ -601,7 +601,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-12 - Navegación entre pantallas principales**
+TC-12 - Navegación entre pantallas principales
 Campo | Descripción
 -- | --
 ID | TC-12
@@ -617,7 +617,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-13 - Regreso mediante navegación del dispositivo**
+TC-13 - Regreso mediante navegación del dispositivo
 Campo | Descripción
 -- | --
 ID | TC-13
@@ -633,7 +633,7 @@ Estado | Pendiente
 Evidencia | Pendiente
 Observaciones | Sin observaciones.
 
-**## TC-14 - Coherencia visual y legilibilidad**
+TC-14 - Coherencia visual y legilibilidad
 Campo | Descripción
 -- | --
 ID | TC-14
