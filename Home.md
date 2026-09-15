@@ -57,10 +57,9 @@ El desarrollo se organiza mediante dos Sprints, cada uno asociado a un increment
 
 | Sprint | Evidencia | Período | Objetivo principal |
 |---|---|---|---|
+| **Sprint 0** |             |                      | Etapa inicial de análisis, diseño y preparación |
 | **Sprint 1** | Evidencia 2 | Hasta el **15/09 – 23:59** | Construcción de la base de la aplicación, interfaces y navegación |
 | **Sprint 2** | Evidencia 3 | Hasta el **13/10 – 23:59** | Integración con API, persistencia, funcionalidades y seguridad |
-
-> **Importante:** Los cambios realizados después de la fecha de cierre de cada Sprint no forman parte del incremento evaluado correspondiente.
 
 ---
 
