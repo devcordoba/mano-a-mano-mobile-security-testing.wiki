@@ -260,7 +260,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ## Daily
 
-### Daily — 09/09/2026
+### Daily - 09/09/2026
 
 **Participantes:** Equipo de desarrollo  
 **Objetivo:** Revisar el avance inicial del Sprint y coordinar las tareas de desarrollo.
@@ -285,7 +285,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ---
 
-### Daily — 10/09/2026
+### Daily - 10/09/2026
 
 **Participantes:** Equipo de desarrollo  
 **Objetivo:** Revisar el avance de las funcionalidades previstas y coordinar las tareas pendientes.
@@ -309,7 +309,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ---
 
-### Daily — 11/09/2026
+### Daily - 11/09/2026
 
 **Participantes:** Equipo de desarrollo  
 **Objetivo:** Verificar el avance de las pantallas restantes y de la navegación.
@@ -333,7 +333,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ---
 
-### Daily — 12/09/2026
+### Daily - 12/09/2026
 
 **Participantes:** Equipo de desarrollo  
 **Objetivo:** Validar el incremento desarrollado y detectar errores pendientes.
@@ -357,7 +357,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android navegable,
 
 ---
 
-### Daily — 13/09/2026
+### Daily - 13/09/2026
 
 **Participantes:** Equipo de desarrollo  
 **Objetivo:** Preparar el cierre del Sprint y las actividades de Review y Retrospective.
