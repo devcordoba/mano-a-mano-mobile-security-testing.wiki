@@ -7,71 +7,6 @@ Las organizaciones podrán publicar oportunidades, gestionar postulaciones y com
 Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto como la planificación y seguimiento de los Sprints, las ceremonias Scrum, las pruebas, las decisiones de ciberseguridad y los incrementos realizados durante el desarrollo de la aplicación.
 
 
-
-## Alcance del sistema
-
-El sistema contempla las siguientes funcionalidades principales:
-
-## Usuarios
-
-- Registro de nuevos usuarios.
-- Inicio de sesión.
-- Gestión de la sesión del usuario.
-- Consulta y actualización de información del perfil.
-- Acceso a funcionalidades según el rol correspondiente.
-
-## Oportunidades de voluntariado
-
-- Visualización de oportunidades disponibles.
-- Consulta del detalle de una oportunidad.
-- Información relacionada con ubicación, causa, tipo de actividad y disponibilidad.
-- Creación de oportunidades por parte de las organizaciones.
-- Modificación de oportunidades.
-- Eliminación de oportunidades.
-- Gestión del estado de las oportunidades.
-
-## Postulaciones
-
-- Consulta de oportunidades disponibles para participar.
-- Postulación de usuarios a oportunidades.
-- Consulta del estado de las postulaciones.
-- Gestión de postulaciones por parte de las organizaciones.
-
-## Organizaciones
-
-- Registro y acceso de organizaciones.
-- Gestión de la información de la organización.
-- Publicación de oportunidades de voluntariado.
-- Administración de las oportunidades publicadas.
-- Consulta y gestión de postulaciones recibidas.
-
-## Comunicación y contacto
-
-- Acceso a información de contacto del proyecto.
-- Acceso a los medios de comunicación definidos para la aplicación.
-- Incorporación de enlaces externos correspondientes a las redes o canales oficiales del proyecto.
-
-## Seguridad
-
-El sistema contemplará mecanismos de seguridad para proteger el acceso y la información gestionada, incluyendo:
-
-- Autenticación de usuarios.
-- Autorización según roles y permisos.
-- Gestión segura de sesiones.
-- Uso de **JWT** para la autenticación.
-- Comunicación segura mediante **HTTPS/TLS**.
-- Validación de los datos enviados al sistema.
-- Protección de información sensible.
-- Control de acceso a los recursos de la API.
-
-## Exclusiones del alcance
-
-El sistema no contempla, dentro del alcance definido para este proyecto:
-
-- Funcionalidades que no estén contempladas en los requerimientos establecidos para el proyecto.
-
-
-
 ### El sistema se encuentra compuesto por los siguientes componentes principales:
 
 1. **Aplicación móvil Android:** Interfaz de usuario, navegación entre pantallas, visualización y gestión de las funcionalidades disponibles para los usuarios.
@@ -106,11 +41,141 @@ El sistema no contempla, dentro del alcance definido para este proyecto:
 
 ---
 
+## Esquema de branching
+
+El proyecto utilizará Gitflow como modelo de branching para organizar el desarrollo y las entregas del proyecto.
+
+Ramas principales:
+
+main
+develop
+feature/*
+release/*
+
+# Planificación del proyecto
+
+El proyecto consiste en el desarrollo de una aplicación móvil basada en la solución desarrollada previamente en el módulo Programador Web. La aplicación tiene como objetivo permitir a los usuarios consultar oportunidades de voluntariado y gestionar las funcionalidades correspondientes al sistema mediante una interfaz adaptada a dispositivos móviles.
+
+La aplicación móvil se integra con una API REST desarrollada en Django, que proporciona acceso a la información persistida en la base de datos.
+
+El desarrollo se organiza mediante dos Sprints, cada uno asociado a un incremento concreto del producto y a su correspondiente evidencia de evaluación.
+
+---
+
+# Organización de los Sprints
+
+| Sprint | Evidencia | Período | Objetivo principal |
+|---|---|---|---|
+| **Sprint 1** | Evidencia 2 | Hasta el **15/09 – 23:59** | Construcción de la base de la aplicación, interfaces y navegación |
+| **Sprint 2** | Evidencia 3 | Hasta el **13/10 – 23:59** | Integración con API, persistencia, funcionalidades y seguridad |
+
+> **Importante:** Los cambios realizados después de la fecha de cierre de cada Sprint no forman parte del incremento evaluado correspondiente.
+
+---
+
+# Sprint 0 – Análisis y planificación
+
+El Sprint 0 corresponde a la etapa inicial de análisis, diseño y preparación del proyecto. En esta etapa se establecieron las bases necesarias para organizar el desarrollo de los Sprints posteriores.
+
+## Actividades realizadas
+
+- Análisis del proyecto desarrollado previamente.
+- Definición y actualización del alcance de la aplicación móvil.
+- Identificación de requisitos funcionales y no funcionales.
+- Elaboración de las Historias de Usuario.
+- Definición de criterios de aceptación.
+- Descomposición de las Historias de Usuario en tareas técnicas.
+- Organización inicial del Product Backlog.
+- Definición del esquema de branching.
+- Creación de Issues y Milestones en GitHub.
+- Configuración del tablero Kanban.
+- Definición de la estructura documental de la Wiki.
+- Planificación inicial de las pruebas.
+- Definición inicial de las políticas de ciberseguridad.
+
+## Artefactos
+
+Los resultados de esta etapa se encuentran documentados en:
+
+- Documento IEEE830 / ERS.
+- Product Backlog.
+- Historias de Usuario.
+- Criterios de aceptación.
+- Issues y tareas técnicas.
+- Esquema de branching.
+- Plan inicial de pruebas.
+- Documentación inicial de ciberseguridad.
+
+
 # Sprint 1 - Base de la aplicación completada
 
 **Período:** Sprint 1
 
 **Objetivo:** Desarrollar la base de la aplicación móvil, implementando la estructura inicial del proyecto, las interfaces, la identidad visual y la navegación entre las distintas pantallas.
+
+## Alcance
+
+### Aplicación móvil
+
+Durante este Sprint se desarrollan:
+
+- Estructura base de la aplicación Android.
+- Splash.
+- Login.
+- Registro.
+- Pantalla principal.
+- Visualización de oportunidades mediante datos de ejemplo.
+- Pantalla de detalle.
+- Pantalla de contacto.
+- Navegación entre las diferentes `Activities`.
+- Retorno desde las Activities secundarias.
+- Transferencia de información entre Activities.
+- Identidad visual y criterios de diseño.
+
+La integración funcional entre la aplicación móvil y la API corresponde al incremento posterior.
+
+### Testing
+
+Durante este Sprint se prepara la estrategia inicial de pruebas:
+
+- Plan de Pruebas.
+- Definición de los casos de prueba.
+- Dos casos de prueba por integrante.
+- Identificación de los requisitos que serán validados.
+- Registro de evidencias.
+- Preparación del reporte de bugs.
+- Organización del tablero Kanban para la gestión de incidencias.
+
+### Ciberseguridad
+
+Durante este Sprint se establece la base de seguridad del proyecto:
+
+- Identificación de riesgos y amenazas relevantes.
+- Definición de políticas de seguridad.
+- Diseño conceptual de la autenticación.
+- Selección y fundamentación de JWT u otro mecanismo equivalente.
+- Definición inicial de políticas de contraseñas.
+- Definición de políticas de gestión de sesiones.
+- Definición de permisos y roles.
+- Consideración de HTTPS/TLS.
+- Definición de criterios de auditoría.
+
+La implementación funcional de autenticación y autorización corresponde al Sprint 2.
+
+---
+
+## Product Backlog comprometido para Sprint 1
+
+| ID | Historia de Usuario | Puntos |
+|---|---|---:|
+| US01 | Configurar la base de la aplicación móvil | 3 |
+| US02 | Presentar interfaces de autenticación y registro | 3 |
+| US03 | Explorar catálogo y consultar detalle de oportunidades | 5 |
+| US04 | Consultar información de contacto institucional | 3 |
+| US05 | Gestionar el flujo global de navegación | 5 |
+| **Total** | | **19** |
+
+Estas Historias de Usuario constituyen el **Sprint Backlog de Sprint 1** y se encuentran descompuestas en sus correspondientes tareas técnicas dentro de GitHub.
 
 ## Descripción
 
