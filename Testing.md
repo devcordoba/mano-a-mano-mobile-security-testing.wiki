@@ -689,6 +689,8 @@ Tomás Huespe | TC-03 | Acceso a la pantalla de Registro | Verificar la correcta
 Kevin Agustín Astrada | TC-07 | Acceso al detalle de oportunidad | Verificar que se pueda acceder correctamente al detalle de una oportunidad.
   | TC-12 | Navegación entre pantallas principales | Verificar que las pantallas del Sprint 1 sean accesibles mediante la navegación definida.
 
+# 10. Enlace a la [Planilla de Test Cases - SPRINT 1](https://docs.google.com/spreadsheets/d/1uBMhdVY9GxsyJlR800rtxhWvceTuhLVBA418kNF3ubE/edit?usp=drive_link)
+
 
 
 
