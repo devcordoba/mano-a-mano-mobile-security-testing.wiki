@@ -1,526 +1,423 @@
-# Plan de Pruebas de Software
+# Plan de Pruebas
 
-**Proyecto:** Mano a Mano  
-**Fecha:** 14/09/2026  
+**Proyecto asociado:** Mano a Mano – Aplicación móvil de voluntariado  
+**Sprint:** Sprint 1 – Base de la aplicación completada
+**Período:** Sprint 1  
 **Versión:** 1.0
 
 ---
 
-# Tabla de contenido
+# 1. Objetivo del trabajo
 
-1. [Historial de Versiones](#1-historial-de-versiones)
-2. [Información del Proyecto](#2-información-del-proyecto)
-3. [Aprobaciones](#3-aprobaciones)
-4. [Resumen Ejecutivo](#4-resumen-ejecutivo)
-5. [Alcance de las Pruebas](#5-alcance-de-las-pruebas)
-   - [Elementos de Pruebas](#51-elementos-de-pruebas)
-   - [Nuevas Funcionalidades a Probar](#52-nuevas-funcionalidades-a-probar)
-   - [Pruebas de Regresión](#53-pruebas-de-regresión)
-   - [Funcionalidades a No Probar](#54-funcionalidades-a-no-probar)
-6. [Enfoque de Pruebas (Estrategia)](#6-enfoque-de-pruebas-estrategia)
-7. [Criterios de Aceptación o Rechazo](#7-criterios-de-aceptación-o-rechazo)
-8. [Criterios de Suspensión](#8-criterios-de-suspensión)
-9. [Criterios de Reanudación](#9-criterios-de-reanudación)
-10. [Entregables](#10-entregables)
-11. [Recursos](#11-recursos)
-    - [Requerimientos de Entornos - Hardware](#111-requerimientos-de-entornos---hardware)
-    - [Requerimientos de Entornos - Software](#112-requerimientos-de-entornos---software)
-    - [Herramientas de Pruebas Requeridas](#113-herramientas-de-pruebas-requeridas)
-    - [Personal](#114-personal)
-    - [Entrenamiento](#115-entrenamiento)
-12. [Planificación y Organización](#12-planificación-y-organización)
-    - [Procedimientos para las Pruebas](#121-procedimientos-para-las-pruebas)
-    - [Matriz de Responsabilidades](#122-matriz-de-responsabilidades)
-    - [Cronograma](#123-cronograma)
-13. [Premisas](#13-premisas)
-14. [Dependencias y Riesgos](#14-dependencias-y-riesgos)
-15. [Referencias](#15-referencias)
-16. [Glosario](#16-glosario)
+Elaborar un **Plan de Pruebas de Software** para verificar y validar el correcto funcionamiento del incremento desarrollado durante el **Sprint 1** de **Mano a Mano**, aplicación móvil orientada a conectar personas interesadas en realizar actividades de voluntariado con organizaciones que ofrecen oportunidades de participación.
+
+Durante este Sprint se desarrolló principalmente la estructura inicial de la aplicación, sus interfaces, identidad visual y navegación entre las diferentes pantallas.
+
+Los objetivos principales de las pruebas del Sprint 1 son:
+
+- Verificar que la aplicación se compile y ejecute correctamente.
+- Validar la correcta visualización de las interfaces implementadas.
+- Verificar la navegación entre las diferentes `Activities`.
+- Validar el flujo de navegación definido para la aplicación.
+- Verificar la transferencia de información entre `Activities`.
+- Comprobar la correcta visualización de las oportunidades utilizando datos de ejemplo.
+- Verificar el acceso a la pantalla de detalle de una oportunidad.
+- Validar el funcionamiento de la pantalla de contacto.
+- Verificar el regreso desde las pantallas secundarias hacia la pantalla anterior.
+- Evaluar aspectos básicos de usabilidad, legibilidad y coherencia visual.
+- Identificar y documentar defectos encontrados durante la ejecución de las pruebas.
 
 ---
 
-# 1. Historial de Versiones
+# 2. Alcance
 
-| Fecha | Versión | Autor | Organización | Descripción |
-|---|---|---|---|---|
-| 14/09/2026 | 1.0 | Equipo de desarrollo | Mano a Mano | Elaboración inicial del Plan de Pruebas de Software correspondiente al Sprint 1. |
+El presente Plan de Pruebas contempla exclusivamente las funcionalidades y componentes implementados durante el **Sprint 1**.
+
+Las pruebas se concentran principalmente en la aplicación móvil Android y en su comportamiento visual y navegable.
+
+Se consideran dentro del alcance:
+
+- Estructura inicial de la aplicación.
+- Inicio de la aplicación mediante Splash.
+- Pantalla de Login.
+- Pantalla de Registro.
+- Pantalla principal (`Main`).
+- Visualización de oportunidades mediante datos de ejemplo.
+- Pantalla de detalle de una oportunidad.
+- Pantalla de Contacto.
+- Navegación entre `Activities`.
+- Transferencia de información entre `Activities`.
+- Regreso entre pantallas.
+- Presentación visual de los elementos.
+- Coherencia de la identidad visual.
+- Usabilidad básica.
+- Compilación y ejecución de la aplicación.
+
+Quedan fuera del alcance del Sprint 1 las funcionalidades que serán implementadas posteriormente, entre ellas:
+
+- Integración con la API REST.
+- Conexión con la base de datos remota.
+- Persistencia de información.
+- Operaciones CRUD.
+- Autenticación funcional.
+- Implementación de JWT.
+- Autorización por roles.
+- Comunicación con servicios externos.
+- Gestión real de usuarios y oportunidades.
+
+Estas funcionalidades serán evaluadas en el Sprint 2 cuando formen parte del incremento correspondiente.
+
+## Componentes
+
+| Componente | Tecnología | Cobertura en Sprint 1 |
+|---|---|---|
+| Aplicación móvil | Android / Java | Interfaces, Activities, navegación y transferencia de información. |
+| Datos de prueba | Datos de ejemplo | Representación de oportunidades en la interfaz. |
+| Backend | Python / Django / Django REST Framework | Fuera del alcance del Sprint 1. |
+| Base de datos | MySQL | Fuera del alcance del Sprint 1. |
+| API REST | Django REST Framework | Fuera del alcance del Sprint 1. |
 
 ---
 
-# 2. Información del Proyecto
+# 3. Estructura del Plan de Pruebas
 
-| Campo | Información |
-|---|---|
-| Empresa / Organización | Proyecto académico ISPC |
-| Proyecto | Mano a Mano |
-| Fecha de preparación | 14/09/2026 |
-| Cliente | Módulo: Programador de Aplicaciones para Móviles - ISPC |
-| Patrocinador principal | - |
-| Gerente / Líder de Proyecto | Equipo de desarrollo |
-| Gerente / Líder de Pruebas de Software | Equipo de desarrollo |
+Esta versión del documento establece la planificación de las pruebas correspondientes al incremento desarrollado durante el **Sprint 1**.
 
----
+## 3.1. Introducción
 
-# 3. Aprobaciones
+**Mano a Mano** es una aplicación móvil Android orientada a facilitar el acceso a oportunidades de voluntariado y conectar a personas interesadas en participar con organizaciones.
 
-| Nombre y Apellido | Cargo | Departamento u Organización | Fecha | Firma |
-|---|---|---|---|---|
-| Lanfranco Darel Caballero | Scrum Master / Developer | Mano a Mano - ISPC | 14/09/2026 | - |
-| Gonzalo Quiroga | Product Owner / Developer | Mano a Mano - ISPC | 14/09/2026 | - |
+Durante el Sprint 1 se desarrolló la base visual y navegable de la aplicación.
 
----
+El incremento incluye:
 
-# 4. Resumen Ejecutivo
-
-El presente documento define el **Plan de Pruebas de Software** para la aplicación móvil **Mano a Mano**, desarrollada en el marco del Módulo: Programador de Aplicaciones para Móviles de la Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales del ISPC.
-
-El propósito del plan es establecer el alcance, estrategia, recursos, responsabilidades, criterios y procedimientos necesarios para verificar el correcto funcionamiento del incremento desarrollado durante el **Sprint 1**.
-
-Durante este Sprint se desarrolló la estructura base de la aplicación Android, las principales interfaces, la identidad visual y la navegación entre las distintas `Activities`.
-
-Las pruebas del Sprint 1 se concentran principalmente en la verificación funcional de las interfaces y los flujos de navegación. También se verificará la transferencia de información entre Activities y la correcta visualización de los datos de ejemplo utilizados durante esta etapa.
-
-La integración con la API REST, la persistencia de datos, las operaciones CRUD, la autenticación funcional, JWT y la autorización por roles forman parte del alcance previsto para el **Sprint 2**, por lo que no constituyen funcionalidades ejecutables dentro del alcance funcional del presente Sprint.
-
-El plan contempla pruebas funcionales, de navegación, de interfaz y de usabilidad básica, junto con el registro de evidencias y defectos encontrados durante la ejecución.
-
----
-
-# 5. Alcance de las Pruebas
-
-Las pruebas estarán orientadas a verificar que las funcionalidades implementadas durante el Sprint 1 cumplan con los criterios de aceptación definidos para las User Stories correspondientes.
-
-El alcance comprende:
-
-- Inicio y ejecución de la aplicación.
+- Estructura inicial del proyecto Android.
+- Configuración de la aplicación.
+- Activities principales.
+- Layouts y recursos.
+- Identidad visual.
 - Pantalla Splash.
 - Pantalla Login.
 - Pantalla Registro.
 - Pantalla Main.
-- Visualización de oportunidades mediante datos de ejemplo.
 - Pantalla Detalle.
-- Transferencia de información entre Activities.
 - Pantalla Contacto.
-- Navegación entre Activities.
-- Regreso desde las pantallas secundarias.
-- Coherencia visual de las interfaces.
-- Visualización correcta de los componentes de la interfaz.
+- Navegación entre pantallas.
+- Transferencia de información entre Activities.
+- Datos de ejemplo para representar oportunidades.
 
-## 5.1 Elementos de Pruebas
+Por lo tanto, las pruebas de este Sprint estarán orientadas principalmente a verificar la **interfaz, navegación, flujo de usuario y comportamiento visual**.
 
-Los principales elementos que serán sometidos a pruebas son:
-
-| Elemento | Descripción |
-|---|---|
-| Splash | Pantalla inicial de la aplicación. |
-| Login | Pantalla de acceso de usuarios. |
-| Registro | Pantalla destinada al proceso inicial de registro. |
-| Main | Pantalla principal donde se presentan las oportunidades. |
-| Detalle | Pantalla que muestra la información de una oportunidad seleccionada. |
-| Contacto | Pantalla con información de contacto del proyecto. |
-| Navegación | Flujo entre las diferentes Activities. |
-| Transferencia de datos | Información enviada desde Main hacia Detalle. |
-| Identidad visual | Logo, colores, estilos y distribución de componentes. |
+La integración con la API REST, la persistencia, las operaciones CRUD y los mecanismos de autenticación y seguridad funcional serán evaluados durante el Sprint 2.
 
 ---
 
-## 5.2 Nuevas Funcionalidades a Probar
+## 3.2. Requerimientos funcionales a validar
 
-Desde el punto de vista del usuario, durante el Sprint 1 se probarán las siguientes funcionalidades:
+Los requerimientos que serán considerados para las pruebas del Sprint 1 son aquellos relacionados directamente con el incremento desarrollado.
 
-### Acceso a la aplicación
+- **RF-01:** Acceso inicial a la aplicación.
+- **RF-02:** Visualización de la pantalla de Login.
+- **RF-03:** Visualización de la pantalla de Registro.
+- **RF-04:** Navegación entre Login y Registro.
+- **RF-05:** Visualización de oportunidades en la pantalla principal.
+- **RF-06:** Acceso al detalle de una oportunidad.
+- **RF-07:** Transferencia de información desde Main hacia Detalle.
+- **RF-08:** Regreso desde Detalle hacia Main.
+- **RF-09:** Acceso a la pantalla de Contacto.
+- **RF-10:** Regreso desde Contacto hacia la pantalla anterior.
+- **RF-11:** Navegación entre las diferentes Activities.
+- **RF-12:** Presentación coherente de los elementos visuales de la aplicación.
 
-El usuario debe poder iniciar la aplicación y visualizar correctamente la pantalla inicial.
-
-### Acceso a Login
-
-El usuario debe poder acceder a la pantalla de inicio de sesión y visualizar correctamente los campos y controles definidos.
-
-### Acceso a Registro
-
-El usuario debe poder acceder a la pantalla de registro desde el flujo correspondiente y visualizar los elementos definidos.
-
-### Visualización de oportunidades
-
-El usuario debe poder visualizar oportunidades utilizando los datos de ejemplo incorporados durante el Sprint 1.
-
-### Consulta del detalle
-
-El usuario debe poder seleccionar una oportunidad y acceder a una pantalla donde se muestre la información correspondiente.
-
-### Transferencia de información
-
-La información seleccionada en la pantalla principal debe ser transferida correctamente hacia la pantalla de detalle.
-
-### Regreso a la pantalla anterior
-
-El usuario debe poder regresar desde Detalle hacia Main y desde las demás Activities cuando corresponda.
-
-### Acceso a Contacto
-
-El usuario debe poder acceder a la pantalla de contacto y visualizar correctamente la información disponible.
-
-### Navegación general
-
-El usuario debe poder recorrer las pantallas implementadas siguiendo el flujo definido para la aplicación.
+Estos requerimientos serán validados mediante los casos de prueba definidos para el Sprint.
 
 ---
 
-## 5.3 Pruebas de Regresión
+# 3.3. Estrategia de pruebas
 
-Las pruebas de regresión tienen como objetivo verificar que los cambios realizados durante el desarrollo no hayan afectado funcionalidades previamente implementadas.
+La estrategia de pruebas del Sprint 1 estará basada principalmente en **pruebas manuales**, debido a que el incremento se encuentra centrado en la construcción de la interfaz y la navegación de la aplicación.
 
-Para el Sprint 1 se consideran principalmente las siguientes pruebas:
+## A. Tipos de pruebas a realizar
 
-- Verificar que la aplicación continúe iniciándose correctamente después de cada modificación.
-- Verificar que la navegación previamente implementada continúe funcionando.
-- Verificar que Login y Registro mantengan su correcta visualización.
-- Verificar que Main continúe mostrando las oportunidades de ejemplo.
-- Verificar que el acceso a Detalle continúe funcionando.
-- Verificar que la transferencia de información hacia Detalle no se vea afectada.
-- Verificar que el regreso desde Detalle hacia Main continúe funcionando.
-- Verificar que Contacto continúe siendo accesible.
-- Verificar que los cambios visuales no produzcan errores en otras Activities.
-
-Las pruebas de regresión se repetirán cuando una modificación pueda afectar directa o indirectamente alguna de estas funcionalidades.
-
----
-
-## 5.4 Funcionalidades a No Probar
-
-Durante el Sprint 1 no se ejecutarán pruebas funcionales sobre características que todavía no forman parte del incremento implementado.
-
-| Funcionalidad | Motivo |
-|---|---|
-| Integración con API REST | Prevista para Sprint 2. |
-| Conexión con base de datos remota | Prevista para Sprint 2. |
-| Persistencia de información | No implementada durante Sprint 1. |
-| CRUD de oportunidades | Previsto para Sprint 2. |
-| Registro real de usuarios | La pantalla de Registro es únicamente parte de la interfaz durante Sprint 1. |
-| Autenticación funcional | Prevista para Sprint 2. |
-| JWT | Previsto para Sprint 2. |
-| Autorización por roles | Prevista para Sprint 2. |
-| Gestión real de postulaciones | Prevista para Sprint 2. |
-| Comunicación real con organizaciones | Fuera del incremento del Sprint 1. |
-
-El riesgo asumido consiste en que estas funcionalidades aún no han sido validadas funcionalmente. Su validación se realizará durante el Sprint 2 una vez implementada la integración con el backend.
-
----
-
-# 6. Enfoque de Pruebas (Estrategia)
-
-La estrategia de pruebas del Sprint 1 estará basada principalmente en pruebas funcionales y de interfaz.
-
-Se utilizarán los siguientes tipos de pruebas:
-
-### Pruebas funcionales
-
-Permitirán comprobar que las funcionalidades implementadas respondan de acuerdo con los criterios de aceptación definidos para cada User Story.
-
-### Pruebas de navegación
-
-Permitirán verificar que los usuarios puedan desplazarse correctamente entre las Activities y regresar a la pantalla anterior cuando corresponda.
-
-### Pruebas de interfaz
-
-Permitirán comprobar la correcta visualización de los componentes, textos, imágenes, botones, campos y demás elementos visuales.
-
-### Pruebas de usabilidad
-
-Permitirán verificar que la navegación y presentación de las interfaces sean claras y comprensibles para el usuario.
-
-### Pruebas de transferencia de información
-
-Permitirán verificar que los datos seleccionados en Main sean enviados correctamente hacia Detalle.
-
-### Pruebas de regresión
-
-Se ejecutarán después de modificaciones que puedan afectar funcionalidades previamente verificadas.
-
-### Pruebas exploratorias
-
-Se realizarán recorridos libres de la aplicación para detectar comportamientos no contemplados inicialmente en los casos de prueba.
-
----
-
-# 7. Criterios de Aceptación o Rechazo
-
-Una funcionalidad será considerada **aceptada** cuando:
-
-- Cumpla los criterios de aceptación definidos para la User Story.
-- La navegación correspondiente funcione correctamente.
-- Los elementos de la interfaz sean visibles y utilizables.
-- La aplicación no presente errores críticos durante la ejecución.
-- La información transferida entre Activities sea correcta.
-- Las pruebas funcionales asociadas sean satisfactorias.
-- Las evidencias correspondientes hayan sido registradas.
-
-Una funcionalidad será considerada **rechazada** cuando:
-
-- No cumpla uno o más criterios de aceptación.
-- Impida continuar con el flujo principal de la aplicación.
-- Produzca errores que provoquen el cierre inesperado de la aplicación.
-- No permita acceder a una Activity requerida.
-- Transfiera información incorrecta entre pantallas.
-- Presente defectos que afecten significativamente la utilización de la aplicación.
-
----
-
-# 8. Criterios de Suspensión
-
-Las pruebas podrán suspenderse temporalmente cuando:
-
-- La aplicación no pueda iniciar o ejecutarse.
-- Exista un error crítico que impida continuar con la ejecución.
-- Una funcionalidad necesaria para ejecutar otros casos de prueba se encuentre bloqueada.
-- Se produzcan errores recurrentes que impidan obtener resultados confiables.
-- El entorno de pruebas no se encuentre disponible.
-
-La suspensión deberá registrarse junto con el motivo y los casos de prueba afectados.
-
----
-
-# 9. Criterios de Reanudación
-
-Las pruebas podrán reanudarse cuando:
-
-- Se haya corregido el defecto que provocó la suspensión.
-- La aplicación vuelva a iniciar y ejecutarse correctamente.
-- El entorno de pruebas vuelva a estar disponible.
-- La funcionalidad bloqueante haya sido corregida.
-- Se haya generado una nueva versión de la aplicación disponible para pruebas.
-
-Luego de la reanudación se deberán repetir los casos afectados por la suspensión.
-
----
-
-# 10. Entregables
-
-Como resultado del proceso de pruebas se generarán o actualizarán los siguientes entregables:
-
-- Plan de Pruebas de Software.
-- Casos de prueba.
-- Evidencias de ejecución.
-- Registro de resultados.
-- Reporte de bugs.
-- Evidencias de defectos encontrados.
-- Registro de correcciones.
-- Resultados de pruebas de regresión.
-- Documentación de pruebas incorporada a la Wiki del proyecto.
-
----
-
-# 11. Recursos
-
-## 11.1 Requerimientos de Entornos - Hardware
-
-Para ejecutar las pruebas se requiere:
-
-- Computadora de desarrollo con capacidad para ejecutar Android Studio.
-- Dispositivo Android físico.
-- Conectividad de red cuando sea necesaria para obtener recursos del proyecto.
-- Espacio de almacenamiento suficiente para el proyecto, herramientas y evidencias.
-- Recursos necesarios para ejecutar el emulador Android en caso de utilizarlo.
-
----
-
-## 11.2 Requerimientos de Entornos - Software
-
-El entorno de pruebas contempla:
-
-- Sistema operativo compatible con Android Studio.
-- Android Studio.
-- Android SDK.
-- Java/JDK compatible con el proyecto.
-- Aplicación Android Mano a Mano.
-- Git.
-- GitHub.
-- Dispositivo físico android.
-- Herramientas de captura de pantalla para registrar evidencias.
-
-Durante el Sprint 1 no se requiere disponer de la API REST ni de la base de datos remota para ejecutar las pruebas funcionales correspondientes al incremento.
-
----
-
-## 11.3 Herramientas de Pruebas Requeridas
-
-Las principales herramientas y técnicas utilizadas son:
-
-| Herramienta / Técnica | Utilización |
-|---|---|
-| Android Studio | Compilación, ejecución y depuración de la aplicación. |
-| Dispositivo Android | Pruebas sobre hardware real cuando se encuentre disponible. |
-| Git / GitHub | Control de versiones y seguimiento del desarrollo. |
-| GitHub Issues | Registro y seguimiento de tareas y defectos. |
-| GitHub Projects | Gestión del flujo de trabajo mediante Kanban. |
-| Capturas de pantalla | Registro de evidencias. |
-| Pruebas manuales | Verificación funcional y de navegación. |
-
----
-
-## 11.4 Personal
-
-El proceso de pruebas será realizado por los integrantes del equipo de desarrollo, distribuyendo las actividades de acuerdo con las necesidades del Sprint.
-
-| Integrante | Rol | Participación en pruebas |
+| Tipo de prueba | Descripción | Herramienta / Método |
 |---|---|---|
-| Lanfranco Darel Caballero | Scrum Master / Developer | Coordinación y ejecución de pruebas. |
-| Gonzalo Quiroga | Product Owner / Developer | Validación de criterios de aceptación y pruebas funcionales. |
-| Gabriel Nata | Developer | Ejecución de pruebas y registro de resultados. |
-| Lucas Monzón | Developer | Ejecución de pruebas y validación funcional. |
-| Ivo Konstantinow | Developer | Ejecución de pruebas y validación de interfaz. |
-| Tomás Huespe | Developer | Testing, documentación y registro de evidencias. |
-| Kevin Agustín Astrada | Developer | Ejecución de pruebas y validación funcional. |
+| Pruebas funcionales | Verificar que las funcionalidades implementadas funcionen de acuerdo con los requisitos. | Planilla de pruebas manuales |
+| Pruebas de navegación | Verificar el recorrido entre las diferentes Activities. | Ejecución manual |
+| Pruebas de interfaz | Verificar la correcta visualización de los elementos de cada pantalla. | Android Studio / dispositivo o emulador |
+| Pruebas de transferencia de datos | Verificar que la información seleccionada se transfiera correctamente entre Activities. | Ejecución manual |
+| Pruebas de usabilidad | Verificar claridad, legibilidad y facilidad de navegación. | Revisión manual |
+| Pruebas exploratorias | Detectar comportamientos inesperados durante el uso de la aplicación. | Ejecución manual |
+| Pruebas de regresión | Verificar que modificaciones realizadas durante el Sprint no afecten funcionalidades previamente implementadas. | Planilla de pruebas |
+
+## B. Justificación del enfoque
+
+Durante el Sprint 1 la aplicación todavía no cuenta con la integración con el backend ni con persistencia de datos.
+
+Por este motivo, las pruebas se concentran en comprobar que la estructura desarrollada cumpla con los requisitos definidos para este incremento.
+
+Se priorizan:
+
+- Navegación.
+- Interfaz.
+- Presentación de información.
+- Transferencia entre Activities.
+- Flujo de usuario.
+- Usabilidad.
+- Coherencia visual.
+
+Las pruebas relacionadas con API REST, base de datos, CRUD, autenticación, JWT, autorización y seguridad funcional serán incorporadas en el Sprint 2.
+
+## C. Entorno de pruebas
+
+**Aplicación:** Android / Java.
+
+**Entorno de desarrollo:** Android Studio.
+
+**Dispositivo de prueba:** dispositivo Android físico y/o emulador.
+
+**Sistema operativo:** Android.
+
+**Control de versiones:** Git / GitHub.
+
+**Datos:** datos de ejemplo cargados en la aplicación.
+
+La configuración específica del dispositivo o emulador utilizado deberá registrarse junto con las evidencias de las pruebas.
 
 ---
 
-## 11.5 Entrenamiento
+# 3.4. Diseño de casos de prueba
 
-No se requiere un entrenamiento especializado para ejecutar las pruebas del Sprint 1.
+Los casos de prueba del Sprint 1 estarán orientados a verificar las User Stories y tareas implementadas durante el Sprint.
 
-Los integrantes deben conocer:
+Cada caso de prueba deberá incluir como mínimo:
 
-- Funcionamiento básico de Android Studio.
-- Ejecución de aplicaciones Android.
-- Uso básico de Git y GitHub.
-- Flujo de trabajo mediante Issues y Kanban.
-- Procedimiento para registrar casos de prueba.
-- Procedimiento para registrar evidencias y bugs.
+- ID del caso de prueba.
+- User Story o requisito relacionado.
+- Módulo o funcionalidad.
+- Descripción.
+- Precondiciones.
+- Pasos a ejecutar.
+- Datos de entrada.
+- Resultado esperado.
+- Resultado obtenido.
+- Estado.
+- Evidencia.
+- Observaciones.
 
----
+## Estructura del Test Case
 
-# 12. Planificación y Organización
-
-## 12.1 Procedimientos para las Pruebas
-
-Las pruebas se realizarán siguiendo el siguiente procedimiento:
-
-1. Identificar la funcionalidad que será probada.
-2. Verificar los criterios de aceptación de la User Story correspondiente.
-3. Preparar el entorno de prueba.
-4. Ejecutar el caso de prueba.
-5. Registrar el resultado obtenido.
-6. Comparar el resultado obtenido con el resultado esperado.
-7. Registrar evidencias mediante capturas o registros correspondientes.
-8. Registrar un bug cuando exista una diferencia entre el resultado esperado y el obtenido.
-9. Corregir el defecto cuando corresponda.
-10. Ejecutar nuevamente la prueba.
-11. Realizar pruebas de regresión cuando los cambios puedan afectar funcionalidades previamente verificadas.
-12. Registrar el resultado final en la documentación del proyecto.
-
----
-
-## 12.2 Matriz de Responsabilidades
-
-| Actividad | Scrum Master | Product Owner | Developers |
-|---|---|---|---|
-| Definir alcance de pruebas | R | A | C |
-| Preparar casos de prueba | R | C | R |
-| Ejecutar pruebas | R | R | R |
-| Validar criterios de aceptación | C | A | R |
-| Registrar bugs | R | C | R |
-| Corregir defectos | C | C | R |
-| Ejecutar regresión | R | C | R |
-| Validar resultado final | C | A | R |
-| Documentar evidencias | R | C | R |
-
-**Referencias:**  
-- **R:** Responsable de ejecutar la actividad.
-- **A:** Responsable de aprobar o validar.
-- **C:** Consultado durante la actividad.
-
----
-
-## 12.3 Cronograma
-
-| Actividad | Sprint | Fecha / período | Resultado esperado |
-|---|---|---|---|
-| Elaboración del Plan de Pruebas | Sprint 1 | Durante el Sprint | Plan documentado |
-| Diseño de casos de prueba | Sprint 1 | Durante el Sprint | Casos definidos |
-| Pruebas de interfaces | Sprint 1 | Durante el Sprint | Interfaces verificadas |
-| Pruebas de navegación | Sprint 1 | Durante el Sprint | Flujo de navegación validado |
-| Pruebas de transferencia de información | Sprint 1 | Durante el Sprint | Datos entre Activities verificados |
-| Registro de evidencias | Sprint 1 | Durante el Sprint | Evidencias documentadas |
-| Registro y corrección de bugs | Sprint 1 | Durante el Sprint | Defectos gestionados |
-| Pruebas de regresión | Sprint 1 | Durante el Sprint | Funcionalidades previamente implementadas verificadas |
-| Cierre del plan | Sprint 1 | 15/09/2026 | Resultados documentados |
-
----
-
-# 13. Premisas
-
-Para la ejecución del presente Plan de Pruebas se consideran las siguientes premisas:
-
-- La aplicación podrá ser compilada y ejecutada correctamente.
-- El entorno de desarrollo estará disponible durante la ejecución de las pruebas.
-- Los integrantes del equipo tendrán acceso al repositorio de GitHub.
-- Se dispondrá de dispositivo físico Android para ejecutar la aplicación.
-- Los datos utilizados durante el Sprint 1 serán datos de ejemplo.
-- La integración con el backend no será necesaria para las pruebas funcionales del Sprint 1.
-- Las funcionalidades correspondientes al backend serán verificadas durante el Sprint 2.
-- Los casos de prueba y evidencias serán documentados en la Wiki del proyecto.
-- Los defectos encontrados serán registrados y gestionados mediante las herramientas utilizadas por el equipo.
-
----
-
-# 14. Dependencias y Riesgos
-
-| Riesgo / Dependencia | Probabilidad | Impacto | Mitigación |
-|---|---|---|---|
-| Cambios en las interfaces durante el Sprint | Media | Medio | Ejecutar pruebas de regresión después de modificaciones relevantes. |
-| Errores de navegación entre Activities | Media | Alto | Probar sistemáticamente los recorridos definidos. |
-| Errores en la transferencia de información | Media | Alto | Verificar los datos enviados y recibidos entre Activities. |
-| Problemas de compilación | Baja | Alto | Realizar compilaciones periódicas durante el desarrollo. |
-| Incompatibilidad con determinados dispositivos Android | Media | Medio | Realizar pruebas en un dispositivo físico Android. |
-| Disponibilidad limitada de dispositivos físicos | Media | Medio | Utilizar el emulador Android como entorno alternativo. |
-| Cambios de alcance durante el Sprint | Media | Medio | Gestionar los cambios mediante el Product Backlog y el seguimiento del Sprint. |
-| Integración futura con API | Media | Alto | Mantener separada la interfaz de la comunicación con el backend. |
-| Disponibilidad de los integrantes | Media | Medio | Redistribuir las tareas y responsabilidades cuando sea necesario. |
-
----
-
-# 15. Referencias
-
-Para la elaboración y ejecución del presente Plan de Pruebas se consideran como referencias:
-
-- **ERS / IEEE 830 de Mano a Mano.**
-- **Product Backlog de Mano a Mano.**
-- **Sprint Backlog del Sprint 1.**
-- User Stories US-01 a US-05.
-- Criterios de aceptación de las User Stories.
-- Definition of Done del Sprint 1.
-- Wiki del proyecto Mano a Mano.
-- GitHub Issues del proyecto.
-- GitHub Projects / Kanban.
-- Documentación de arquitectura y diseño del proyecto.
-- Documentación correspondiente al Sprint 1.
-- Planificación y evidencias de las pruebas realizadas.
-
----
-
-# 16. Glosario
-
-| Término | Definición |
+| Campo | Descripción |
 |---|---|
-| **Mano a Mano** | Aplicación móvil orientada a conectar personas interesadas en realizar voluntariado con organizaciones que ofrecen oportunidades. |
-| **Android** | Sistema operativo móvil sobre el cual se desarrolla la aplicación. |
-| **Activity** | Componente de Android utilizado para representar una pantalla o interacción dentro de la aplicación. |
-| **API REST** | Interfaz que permitirá la comunicación entre la aplicación móvil y el backend. |
-| **Backend** | Componente del sistema encargado de la lógica de negocio, servicios y acceso a los datos. |
-| **CRUD** | Operaciones de crear, consultar, modificar y eliminar información. |
-| **Django** | Framework utilizado para el desarrollo del backend. |
-| **Django REST Framework** | Framework utilizado para implementar servicios REST en Django. |
-| **MySQL** | Sistema de gestión de base de datos utilizado por el proyecto. |
-| **JWT** | Mecanismo previsto para la autenticación mediante tokens. |
-| **Sprint** | Iteración de trabajo dentro de Scrum durante la cual se desarrolla un incremento del producto. |
-| **User Story** | Descripción de una necesidad o funcionalidad desde la perspectiva del usuario. |
-| **Task** | Tarea concreta utilizada para implementar una User Story. |
-| **Caso de prueba** | Conjunto de condiciones, pasos y resultados esperados utilizados para verificar una funcionalidad. |
-| **Prueba funcional** | Prueba destinada a verificar que una funcionalidad se comporte de acuerdo con sus requisitos. |
-| **Prueba de regresión** | Prueba destinada a verificar que cambios realizados no hayan afectado funcionalidades existentes. |
-| **Bug** | Defecto o comportamiento incorrecto detectado durante una prueba. |
-| **Evidencia** | Registro que permite demostrar el resultado de una prueba, como una captura de pantalla. |
-| **Testing** | Proceso de evaluación del software para detectar defectos y verificar el cumplimiento de los requisitos. |
-| **Kanban** | Método visual utilizado para gestionar y visualizar el flujo de trabajo. |
-| **GitHub** | Plataforma utilizada para alojar el repositorio, gestionar Issues y organizar el proyecto. |
-| **Definition of Done** | Condiciones que deben cumplirse para considerar terminada una User Story o tarea. |
+| ID | Identificador único del caso de prueba. |
+| User Story | User Story relacionada con el caso. |
+| Módulo | Pantalla o funcionalidad evaluada. |
+| Descripción | Qué se desea verificar. |
+| Precondiciones | Condiciones necesarias antes de comenzar. |
+| Pasos | Acciones que debe realizar el tester. |
+| Datos de entrada | Información utilizada durante la prueba. |
+| Resultado esperado | Comportamiento que debería producirse. |
+| Resultado obtenido | Comportamiento observado durante la ejecución. |
+| Estado | Aprobado / Fallido / Bloqueado. |
+| Evidencia | Captura, video u otra evidencia. |
+| Observaciones | Información adicional o acciones correctivas. |
+
+Los casos serán registrados en la **Planilla de Test Cases** correspondiente y relacionados con las User Stories del Sprint 1.
+
+---
+
+# 3.5. Registro de resultados
+
+Los resultados de los casos de prueba deberán registrarse en la planilla correspondiente.
+
+Cada caso deberá indicar:
+
+- **Aprobado:** el resultado obtenido coincide con el resultado esperado.
+- **Fallido:** el resultado obtenido no coincide con el resultado esperado.
+- **Bloqueado:** la prueba no puede ejecutarse debido a una dependencia o defecto previo.
+
+También deberán incorporarse, cuando corresponda:
+
+- Capturas de pantalla.
+- Videos o microvideos.
+- Observaciones.
+- Descripción del defecto encontrado.
+- Referencia al Issue correspondiente cuando exista un bug.
+
+Cuando una prueba resulte **Fallida** y corresponda a un defecto del sistema, se deberá registrar el bug en GitHub Issues y asignarlo al tablero Kanban correspondiente.
+
+---
+
+# 4. Módulos considerados en el Sprint 1
+
+## 4.1. Inicio de la aplicación
+
+Se verificará el comportamiento inicial de la aplicación.
+
+Ejemplos:
+
+- Inicio correcto de la aplicación.
+- Visualización de Splash.
+- Continuidad del flujo hacia la pantalla correspondiente.
+- Ausencia de errores críticos durante el inicio.
+
+---
+
+## 4.2. Login y Registro
+
+Se verificará la presentación y navegación de las pantallas de acceso y registro.
+
+Ejemplos:
+
+- Visualización de Login.
+- Visualización de Registro.
+- Presencia de los campos y controles definidos.
+- Legibilidad de los elementos.
+- Navegación Login → Registro.
+- Navegación Registro → Login.
+
+**Nota:** durante el Sprint 1 se verifica la interfaz y navegación. La autenticación funcional será implementada y probada posteriormente.
+
+---
+
+## 4.3. Pantalla principal y oportunidades
+
+Se verificará la presentación de las oportunidades utilizando los datos de ejemplo definidos para el Sprint.
+
+Ejemplos:
+
+- Acceso a Main.
+- Visualización de las oportunidades.
+- Correcta presentación de la información.
+- Selección de una oportunidad.
+- Acceso a la pantalla de detalle.
+
+---
+
+## 4.4. Detalle de una oportunidad
+
+Se verificará el flujo entre la pantalla principal y el detalle.
+
+Ejemplos:
+
+- Seleccionar una oportunidad.
+- Abrir la pantalla Detalle.
+- Transferir la información correspondiente.
+- Mostrar correctamente la información recibida.
+- Regresar desde Detalle hacia Main.
+- Verificar el flujo completo **Main → Detalle → Main**.
+
+---
+
+## 4.5. Pantalla de Contacto
+
+Se verificará la disponibilidad y presentación de la información de contacto.
+
+Ejemplos:
+
+- Acceso a Contacto.
+- Visualización de la información de contacto.
+- Correcta presentación de los elementos gráficos.
+- Regreso a la pantalla anterior.
+
+---
+
+## 4.6. Navegación general
+
+Se verificará el recorrido general de la aplicación.
+
+Ejemplos:
+
+- Navegación desde Splash.
+- Acceso a Login.
+- Acceso a Registro.
+- Acceso a Main.
+- Acceso a Contacto.
+- Acceso a Detalle.
+- Regreso entre Activities.
+- Ausencia de elementos de navegación sin destino.
+- Correcto funcionamiento del flujo general.
+
+---
+
+## 4.7. Interfaz, usabilidad y coherencia visual
+
+Se verificará que las diferentes pantallas mantengan una presentación coherente.
+
+Se considerarán:
+
+- Identidad visual definida para el proyecto.
+- Logo.
+- Paleta de colores.
+- Tipografías.
+- Distribución de elementos.
+- Legibilidad.
+- Coherencia entre pantallas.
+- Tamaño y disposición de controles.
+- Facilidad de navegación.
+- Uso adecuado de los elementos de la interfaz.
+
+---
+
+# 5. Entregables
+
+Como parte del proceso de pruebas del Sprint 1 se deberán disponer los siguientes elementos:
+
+1. **Plan de Pruebas de Software.**
+2. **Planilla de Test Cases.**
+3. **Evidencias de ejecución.**
+4. **Reporte de Bugs**, en caso de detectarse defectos.
+5. **Issues de bugs cargados en GitHub.**
+6. **Tablero Kanban con los bugs asignados.**
+7. Documentación correspondiente dentro de la **Wiki del repositorio**.
+
+La sección **Testing** de la Wiki deberá permitir identificar claramente:
+
+- Plan de Pruebas.
+- Planilla de Test Cases.
+- Evidencias.
+- Reporte de Bugs.
+- Estado de las pruebas.
+- Bugs registrados y su correspondiente gestión en el Kanban.
+
+---
+
+# 6. Criterios de evaluación
+
+La calidad del proceso de pruebas del Sprint 1 será evaluada considerando:
+
+- Correcta identificación de las funcionalidades desarrolladas.
+- Cobertura de las User Stories del Sprint.
+- Calidad y claridad de los casos de prueba.
+- Definición correcta de precondiciones.
+- Definición clara de resultados esperados.
+- Registro de los resultados obtenidos.
+- Incorporación de evidencias.
+- Correcta identificación y documentación de bugs.
+- Correspondencia entre los bugs detectados y los Issues de GitHub.
+- Gestión de los bugs mediante el tablero Kanban.
+- Verificación de la navegación entre Activities.
+- Verificación de la transferencia de información.
+- Evaluación de la interfaz y usabilidad.
+- Presentación formal de la documentación.
+
+---
+
+# 7. Actualización del documento
+
+El Plan de Pruebas es un **documento vivo** y podrá actualizarse a medida que avance el desarrollo del proyecto.
+
+Para el Sprint 1, cualquier modificación relevante sobre las interfaces, navegación o funcionalidades implementadas deberá reflejarse en los casos de prueba correspondientes.
+
+El documento podrá ampliarse en el Sprint 2 cuando se incorporen nuevas funcionalidades, tales como:
+
+- Integración con la API REST.
+- Persistencia de datos.
+- Operaciones CRUD.
+- Autenticación.
+- JWT.
+- Autorización por roles.
+- Comunicación entre aplicación, backend y base de datos.
+- Pruebas de seguridad.
+- Pruebas de integración.
+
+Los cambios deberán quedar reflejados tanto en la **Planilla de Test Cases** como en la documentación de Testing de la Wiki.
