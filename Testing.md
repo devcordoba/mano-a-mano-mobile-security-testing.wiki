@@ -112,24 +112,45 @@ La integración con la API REST, la persistencia, las operaciones CRUD y los mec
 
 ---
 
-## 3.2. Requerimientos funcionales a validar
+## 3.2. Requerimientos a validar
 
-Los requerimientos que serán considerados para las pruebas del Sprint 1 son aquellos relacionados directamente con el incremento desarrollado.
+Los requerimientos considerados para las pruebas del Sprint 1 son aquellos relacionados directamente con el incremento desarrollado. Los identificadores corresponden a los definidos en las secciones 3.1 y 3.2 del **Documento IEEE 830** del proyecto, a fin de mantener la trazabilidad entre requerimientos, User Stories y casos de prueba.
 
-- **RF-01:** Acceso inicial a la aplicación.
-- **RF-02:** Visualización de la pantalla de Login.
-- **RF-03:** Visualización de la pantalla de Registro.
-- **RF-04:** Navegación entre Login y Registro.
-- **RF-05:** Visualización de oportunidades en la pantalla principal.
-- **RF-06:** Acceso al detalle de una oportunidad.
-- **RF-07:** Transferencia de información desde Main hacia Detalle.
-- **RF-08:** Regreso desde Detalle hacia Main.
-- **RF-09:** Acceso a la pantalla de Contacto.
-- **RF-10:** Regreso desde Contacto hacia la pantalla anterior.
-- **RF-11:** Navegación entre las diferentes Activities.
-- **RF-12:** Presentación coherente de los elementos visuales de la aplicación.
+### Requerimientos Funcionales
 
-Estos requerimientos serán validados mediante los casos de prueba definidos para el Sprint.
+| ID | Descripción | User Story | Test Cases |
+| :-: | :-- | :-: | :-: |
+| RF-19 | Presentar una pantalla de inicio al abrir la aplicación | US01 | TC-01 |
+| RF-01 | Registrar nuevos usuarios | US02 | TC-03 |
+| RF-02 | Iniciar sesión en la aplicación | US02 | TC-02 |
+| RF-05 | Visualizar oportunidades de voluntariado disponibles | US03 | TC-05 |
+| RF-20 | Buscar y filtrar oportunidades de voluntariado | US03 | TC-06 |
+| RF-06 | Consultar el detalle de una oportunidad | US03 | TC-07 |
+| RF-15 | Consultar información de contacto del proyecto | US04 | TC-09 |
+| RF-16 | Acceder a los medios de comunicación y enlaces oficiales | US04 | TC-10 |
+| RF-21 | Navegar entre las pantallas de la aplicación | US05 | TC-04, TC-12 |
+| RF-22 | Regresar desde una pantalla hacia la anterior | US05 | TC-11, TC-13 |
+| RF-23 | Transferir información entre pantallas de la aplicación | US03, US05 | TC-08 |
+
+### Requerimientos No Funcionales
+
+| ID | Descripción | Test Cases |
+| :-: | :-- | :-: |
+| RNF-01 | Interfaz clara, coherente y adecuada para dispositivos móviles | TC-02, TC-14 |
+| RNF-07 | Separación entre interfaz móvil, lógica de negocio y persistencia | Revisión técnica |
+| RNF-10 | Navegación coherente y regreso entre pantallas | TC-12, TC-13 |
+| RNF-11 | Compatibilidad con dispositivos Android 5.0 (API 21) o superior | TC-01 |
+| RNF-12 | Mantener la identidad visual definida para el proyecto | TC-14 |
+| RNF-13 | Cumplimiento de criterios de accesibilidad: contraste de texto y áreas táctiles | TC-02, TC-14 |
+| RNF-14 | Las pantallas superadas del flujo no permanecen accesibles con el botón Atrás | TC-13 |
+
+### Requerimientos fuera del alcance del Sprint 1
+
+Los siguientes requerimientos serán validados durante el Sprint 2, cuando formen parte del incremento correspondiente:
+
+RF-03, RF-04, RF-07 a RF-14, RF-17, RF-18, RNF-02, RNF-03, RNF-04, RNF-05, RNF-06 y RNF-09.
+
+Corresponden a la integración con la API REST, la persistencia de datos, las operaciones CRUD, la autenticación funcional mediante JWT y el control de acceso por roles.
 
 ---
 
