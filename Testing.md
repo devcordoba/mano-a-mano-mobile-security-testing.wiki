@@ -421,3 +421,232 @@ El documento podrá ampliarse en el Sprint 2 cuando se incorporen nuevas funcion
 - Pruebas de integración.
 
 Los cambios deberán quedar reflejados tanto en la **Planilla de Test Cases** como en la documentación de Testing de la Wiki.
+
+
+PLANILLA DE TEST CASES - SPRINT 1
+
+TC-01 - Visualización de la pantalla inicial.
+Campo | Descripción
+-- | --
+ID | TC-01
+User Story | US01 – Base de la aplicación
+Módulo | Splash / Inicio
+Descripción | Verificar que la aplicación presente correctamente la pantalla inicial al ser ejecutada.
+Precondiciones | La aplicación se encuentra instalada en el dispositivo o emulador.
+Pasos | 1. Ejecutar la aplicación.2. Observar la pantalla inicial.3. Esperar la transición hacia la siguiente pantalla.
+Datos de entrada | No aplica.
+Resultado esperado | La pantalla inicial se visualiza correctamente y la aplicación continúa su flujo de inicio sin errores.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-02 - Visualización del formulario de Login
+Campo | Descripción
+-- | --
+ID | TC-02
+User Story | US02 – Login y Registro
+Módulo | Login
+Descripción | Verificar que la pantalla de Login se encuentre disponible y presente correctamente sus elementos principales.
+Precondiciones | La aplicación se encuentra instalada y ejecutándose.
+Pasos | 1. Acceder a la pantalla de Login.2. Observar los campos disponibles.3. Verificar la presencia de los controles correspondientes.
+Datos de entrada | No aplica.
+Resultado esperado | La pantalla de Login se muestra correctamente, con sus campos y controles visibles, legibles y organizados.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-03 - Acceso a la pantalla de registro
+Campo | Descripción
+-- | --
+ID | TC-03
+User Story | US02 – Login y Registro
+Módulo | Registro
+Descripción | Verificar que el usuario pueda acceder a la pantalla de Registro y visualizar los campos definidos.
+Precondiciones | La pantalla de Login se encuentra disponible.
+Pasos | 1. Acceder a Login.2. Seleccionar la opción para registrarse.3. Observar la pantalla de Registro.4. Verificar los campos y controles disponibles.
+Datos de entrada | No aplica.
+Resultado esperado | Se muestra correctamente la pantalla de Registro con los campos y controles definidos para el usuario.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-04 - Navegación entre login y usuario 
+Campo | Descripción
+-- | --
+ID | TC-04
+User Story | US02 – Login y Registro
+Módulo | Login / Registro
+Descripción | Verificar que el usuario pueda desplazarse correctamente entre las pantallas de Login y Registro.
+Precondiciones | La aplicación se encuentra ejecutándose y la pantalla de Login está disponible.
+Pasos | 1. Acceder a Login.2. Seleccionar la opción de Registro.3. Verificar que se muestre Registro.4. Utilizar la opción disponible para regresar a Login.
+Datos de entrada | No aplica.
+Resultado esperado | La navegación entre Login y Registro funciona correctamente y cada pantalla se muestra sin errores.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-05 - Visualización de oportunidades 
+Campo | Descripción
+-- | --
+ID | TC-05
+User Story | US03 – Main y detalle
+Módulo | Main / Oportunidades
+Descripción | Verificar que la pantalla principal muestre correctamente las oportunidades disponibles mediante datos de ejemplo.
+Precondiciones | La aplicación se encuentra ejecutándose y el usuario puede acceder a la pantalla Main.
+Pasos | 1. Acceder a Main.2. Observar el listado de oportunidades.3. Verificar que las oportunidades se presenten correctamente.
+Datos de entrada | Datos de oportunidades de ejemplo incluidos en la aplicación.
+Resultado esperado | Se muestra el listado de oportunidades de manera correcta, ordenada y legible.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | La prueba utiliza datos de ejemplo y no requiere conexión con API.
+
+TC-06 - Búsqueda de oportunidades
+Campo | Descripción
+-- | --
+ID | TC-06
+User Story | US03 – Main y detalle
+Módulo | Main / Búsqueda
+Descripción | Verificar que la funcionalidad de búsqueda permita localizar oportunidades mediante los datos disponibles.
+Precondiciones | La pantalla Main se encuentra disponible y contiene oportunidades de ejemplo.
+Pasos | 1. Acceder a Main.2. Seleccionar el campo de búsqueda.3. Ingresar un término correspondiente a una oportunidad existente.4. Observar los resultados mostrados.
+Datos de entrada | Término de búsqueda correspondiente a una oportunidad de ejemplo.
+Resultado esperado | Se muestran las oportunidades relacionadas con el término ingresado.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-07 - Acceso al detalle de oportunidad
+Campo | Descripción
+-- | --
+ID | TC-07
+User Story | US03 – Main y detalle
+Módulo | Detalle de oportunidad
+Descripción | Verificar que el usuario pueda acceder al detalle de una oportunidad desde el listado principal.
+Precondiciones | Main se encuentra disponible y contiene al menos una oportunidad de ejemplo.
+Pasos | 1. Acceder a Main.2. Seleccionar una oportunidad del listado.3. Observar la pantalla de detalle.
+Datos de entrada | Una oportunidad de ejemplo seleccionada del listado.
+Resultado esperado | Se abre la pantalla de detalle y se muestra correctamente la información correspondiente a la oportunidad seleccionada.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-08 - Transferencia correcta de información al detalle
+Campo | Descripción
+-- | --
+ID | TC-08
+User Story | US03 – Main y detalle
+Módulo | Main / Detalle
+Descripción | Verificar que la información de la oportunidad seleccionada sea la misma que se presenta en su pantalla de detalle.
+Precondiciones | Main contiene oportunidades de ejemplo.
+Pasos | 1. Acceder a Main.2. Identificar una oportunidad y registrar visualmente sus datos.3. Seleccionarla.4. Comparar la información mostrada en el detalle con la información de la oportunidad seleccionada.
+Datos de entrada | Datos de una oportunidad de ejemplo.
+Resultado esperado | La información mostrada en el detalle corresponde correctamente a la oportunidad seleccionada, sin mezclar datos con otra oportunidad.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-09 - Acceso a la pantalla de contacto
+Campo | Descripción
+-- | --
+ID | TC-09
+User Story | US04 – Contacto
+Módulo | Contacto
+Descripción | Verificar que el usuario pueda acceder a la pantalla de Contacto desde la navegación definida.
+Precondiciones | La aplicación se encuentra ejecutándose y la navegación principal está disponible.
+Pasos | 1. Acceder a la navegación principal.2. Seleccionar la opción "Contacto".3. Observar la pantalla mostrada.
+Datos de entrada | No aplica.
+Resultado esperado | Se accede correctamente a la pantalla de Contacto y se muestra su información sin errores.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-10 - Consulta de medios de contacto
+Campo | Descripción
+-- | --
+ID | TC-10
+User Story | US04 – Contacto
+Módulo | Contacto
+Descripción | Verificar que la pantalla de Contacto presente correctamente la información y los medios disponibles para comunicarse con el proyecto.
+Precondiciones | La pantalla de Contacto se encuentra disponible.
+Pasos | 1. Acceder a Contacto.2. Observar la información presentada.3. Identificar los medios de contacto disponibles.4. Seleccionar un medio de contacto disponible.
+Datos de entrada | Información de contacto configurada en la aplicación.
+Resultado esperado | La información de contacto se muestra correctamente y el medio seleccionado permite iniciar la acción de comunicación correspondiente, cuando el dispositivo dispone de la aplicación necesaria.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | La prueba no requiere conexión con API.
+
+TC-11 - Regreso desde el detalle a MAIN 
+Campo | Descripción
+-- | --
+ID | TC-11
+User Story | US03 – Main y detalle
+Módulo | Detalle / Navegación
+Descripción | Verificar que el usuario pueda regresar correctamente desde el detalle de una oportunidad hacia la pantalla principal.
+Precondiciones | El usuario se encuentra visualizando el detalle de una oportunidad.
+Pasos | 1. Acceder al detalle de una oportunidad.2. Utilizar la opción de regreso disponible.3. Observar la pantalla resultante.
+Datos de entrada | Una oportunidad de ejemplo.
+Resultado esperado | El usuario regresa correctamente a Main y puede visualizar nuevamente el listado de oportunidades.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-12 - Navegación entre pantallas principales
+Campo | Descripción
+-- | --
+ID | TC-12
+User Story | US05 – Navegación de Activities
+Módulo | Navegación general
+Descripción | Verificar que las pantallas definidas para el Sprint 1 sean accesibles mediante los mecanismos de navegación establecidos.
+Precondiciones | La aplicación se encuentra instalada y funcionando.
+Pasos | 1. Iniciar la aplicación.2. Acceder a las pantallas disponibles del Sprint 1 mediante los controles de navegación.3. Verificar cada destino.4. Repetir el recorrido utilizando las opciones disponibles.
+Datos de entrada | No aplica.
+Resultado esperado | Las pantallas definidas para el Sprint 1 son accesibles y cada elemento de navegación conduce a su destino correspondiente.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-13 - Regreso mediante navegación del dispositivo
+Campo | Descripción
+-- | --
+ID | TC-13
+User Story | US05 – Navegación de Activities
+Módulo | Navegación general
+Descripción | Verificar que el botón o gesto de regreso del dispositivo permita volver a la pantalla anterior de forma coherente.
+Precondiciones | El usuario se encuentra en una pantalla secundaria del Sprint 1.
+Pasos | 1. Acceder a una pantalla secundaria.2. Utilizar el mecanismo de regreso del dispositivo.3. Observar la pantalla resultante.4. Repetir la prueba desde otra pantalla secundaria.
+Datos de entrada | No aplica.
+Resultado esperado | La aplicación regresa a la pantalla anterior correspondiente sin cerrar inesperadamente la aplicación ni producir errores de navegación.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Sin observaciones.
+
+TC-14 - Coherencia visual y legilibilidad
+Campo | Descripción
+-- | --
+ID | TC-14
+User Story | US05 – Navegación de Activities
+Módulo | Interfaz / Usabilidad
+Descripción | Verificar que las pantallas del Sprint 1 mantengan una presentación visual coherente, clara y legible.
+Precondiciones | La aplicación se encuentra instalada y las pantallas del Sprint 1 están disponibles.
+Pasos | 1. Recorrer las principales pantallas de la aplicación.2. Observar textos, botones, campos, iconos y elementos de navegación.3. Verificar la legibilidad de los contenidos.4. Comparar la coherencia visual entre las diferentes pantallas.
+Datos de entrada | No aplica.
+Resultado esperado | Los elementos visuales son legibles, están correctamente organizados y mantienen una identidad visual coherente entre las pantallas del Sprint 1.
+Resultado obtenido | Pendiente de ejecución.
+Estado | Pendiente
+Evidencia | Pendiente
+Observaciones | Registrar cualquier inconsistencia visual detectada durante la ejecución.
+
+
