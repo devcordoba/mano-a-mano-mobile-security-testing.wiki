@@ -1,5 +1,3 @@
-# Bienvenido a la Wiki de Mano a Mano
-
 **Mano a Mano** es una aplicación móvil orientada a conectar a personas interesadas en colaborar con organizaciones que ofrecen oportunidades de voluntariado.
 
 La aplicación permitirá a los usuarios explorar convocatorias de voluntariado y encontrar propuestas de acuerdo con diferentes características, como ubicación, causa, tipo de actividad y disponibilidad.
@@ -8,6 +6,103 @@ Las organizaciones podrán publicar oportunidades, gestionar postulaciones y com
 
 Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto como la planificación y seguimiento de los Sprints, las ceremonias Scrum, las pruebas, las decisiones de ciberseguridad y los incrementos realizados durante el desarrollo de la aplicación.
 
+
+## Alcance del sistema
+
+El sistema contempla las siguientes funcionalidades principales:
+
+## Usuarios
+
+- Registro de nuevos usuarios.
+- Inicio de sesión.
+- Gestión de la sesión del usuario.
+- Consulta y actualización de información del perfil.
+- Acceso a funcionalidades según el rol correspondiente.
+
+## Oportunidades de voluntariado
+
+- Visualización de oportunidades disponibles.
+- Consulta del detalle de una oportunidad.
+- Información relacionada con ubicación, causa, tipo de actividad y disponibilidad.
+- Creación de oportunidades por parte de las organizaciones.
+- Modificación de oportunidades.
+- Eliminación de oportunidades.
+- Gestión del estado de las oportunidades.
+
+## Postulaciones
+
+- Consulta de oportunidades disponibles para participar.
+- Postulación de usuarios a oportunidades.
+- Consulta del estado de las postulaciones.
+- Gestión de postulaciones por parte de las organizaciones.
+
+## Organizaciones
+
+- Registro y acceso de organizaciones.
+- Gestión de la información de la organización.
+- Publicación de oportunidades de voluntariado.
+- Administración de las oportunidades publicadas.
+- Consulta y gestión de postulaciones recibidas.
+
+## Comunicación y contacto
+
+- Acceso a información de contacto del proyecto.
+- Acceso a los medios de comunicación definidos para la aplicación.
+- Incorporación de enlaces externos correspondientes a las redes o canales oficiales del proyecto.
+
+## Seguridad
+
+El sistema contemplará mecanismos de seguridad para proteger el acceso y la información gestionada, incluyendo:
+
+- Autenticación de usuarios.
+- Autorización según roles y permisos.
+- Gestión segura de sesiones.
+- Uso de **JWT** para la autenticación.
+- Comunicación segura mediante **HTTPS/TLS**.
+- Validación de los datos enviados al sistema.
+- Protección de información sensible.
+- Control de acceso a los recursos de la API.
+
+## Exclusiones del alcance
+
+El sistema no contempla, dentro del alcance definido para este proyecto:
+
+- Funcionalidades que no estén contempladas en los requerimientos establecidos para el proyecto.
+
+
+El sistema se encuentra compuesto por los siguientes componentes principales:
+
+1. **Aplicación móvil Android:** Interfaz de usuario, navegación entre pantallas, visualización y gestión de las funcionalidades disponibles para los usuarios.
+
+2. **API REST – Backend Django:** Proporciona los servicios necesarios para la aplicación móvil, gestionando la lógica de negocio, autenticación, autorización, acceso a los datos y operaciones CRUD.
+
+3. **Base de datos:** Almacena la información persistente del sistema, incluyendo usuarios, organizaciones, oportunidades de voluntariado y postulaciones.
+
+---
+
+## Equipo de desarrollo
+
+| Nombre | Rol |
+|--------|-----|
+| Lanfranco Darel Caballero | Scrum Master / Developer |
+| Gonzalo Quiroga | Product Owner / Developer |
+| Gabriel Nata | Developer |
+| Lucas Monzón | Developer |
+| Ivo Konstantinow | Developer |
+| Tomás Huespe | Developer |
+| Kevin Agustín Astrada | Developer |
+
+---
+
+## Tecnologías
+
+- **Aplicación móvil:** Android, Java
+- **Backend:** Python, Django, Django REST Framework
+- **Base de datos:** MySQL
+- **Control de versiones:** Git y GitHub
+- **Gestión ágil:** GitHub Issues / Projects (Kanban)
+
+---
 
 # Sprint 1 - Base de la aplicación completada
 
