@@ -228,7 +228,7 @@ El objetivo definido para el Sprint 1 fue desarrollar la base de la aplicación 
 
 Durante la planificación se seleccionaron las User Stories correspondientes al alcance del Sprint 1:
 
-- **US01 — Implementar estructura base de la aplicación móvil.**
+- **US01 - Implementar estructura base de la aplicación móvil.**
 - **US02 - Implementar pantallas de acceso y registro.**
 - **US03 - Implementar pantalla principal y detalle de una oportunidad.**
 - **US04 - Implementar pantalla de contacto**
