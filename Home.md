@@ -494,7 +494,7 @@ Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
 
 - Capturas de las diferentes pantallas: [Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - Evidencias de navegación: [Ver video](url)
-- Evidencias del traspaso de información entre `Activities`: Dentro de [Capturas]([Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)) revisar Paso de info de Login a Main 1.png y Paso de info de Login a Main 2.png
+- Evidencias del traspaso de información entre `Activities`: Dentro de [Capturas](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing) revisar Paso de info de Login a Main 1.png y Paso de info de Login a Main 2.png
 - Video de recorrido de la aplicación:
 - Testing: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - Documentación de las decisiones de ciberseguridad: [Ir a apartado Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
