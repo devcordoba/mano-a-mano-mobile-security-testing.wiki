@@ -32,6 +32,20 @@ Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto 
 
 ---
 
+
+## Secciones
+
+- [Documento IEEE 830](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830)
+- [Plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Plan-de-seguridad)
+- [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
+- [Capturas de la App](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
+- [Video del funcionamiento de la App](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
+- [Tablero Kanban](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/projects)
+- [Wiki del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki)
+- [Repositorio del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/)
+
+---
+
 ## Esquema de branching
 
 El proyecto utilizará Gitflow como modelo de branching para organizar el desarrollo y las entregas del proyecto.
