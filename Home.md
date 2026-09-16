@@ -40,7 +40,7 @@ Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto 
 - [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - [Capturas de la App](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - [Video del funcionamiento de la App](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
-- [Tablero Kanban](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/projects)
+- [Tablero Kanban](https://github.com/orgs/devcordoba/projects/19)
 - [Wiki del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki)
 - [Repositorio del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/)
 
