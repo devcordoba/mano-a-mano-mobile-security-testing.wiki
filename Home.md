@@ -433,9 +433,9 @@ Como resultado de la Review, se acordó continuar con el desarrollo de las funci
 ## Evidencias
 
 - Capturas de las principales pantallas: [Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
-- Video de recorrido de la aplicación.
+- Video de recorrido de la aplicación. [Video de la app](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - Repositorio del proyecto: [Github mano-a-mano](https://github.com/devcordoba/mano-a-mano-mobile-security-testing)
-- Documentación correspondiente al Sprint (Actual Wiki)
+- Documentación correspondiente al Sprint [Apartado actual](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki)
 
 ---
 
@@ -493,9 +493,9 @@ Las acciones definidas serán utilizadas como referencia durante la planificaci�
 Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
 
 - Capturas de las diferentes pantallas: [Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
-- Evidencias de navegación: [Ver video](url)
+- Evidencias de navegación: [Ver video](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - Evidencias del traspaso de información entre `Activities`: Dentro de [Capturas](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing) revisar Paso de info de Login a Main 1.png y Paso de info de Login a Main 2.png
-- Video de recorrido de la aplicación:
+- Video de recorrido de la aplicación: [Ver video](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - Testing: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - Documentación de las decisiones de ciberseguridad: [Ir a plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Plan-de-seguridad)
 - Issues y Tasks correspondientes al trabajo realizado: [Tablero Kanban](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/projects)
