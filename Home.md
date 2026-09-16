@@ -432,10 +432,10 @@ Como resultado de la Review, se acordó continuar con el desarrollo de las funci
 
 ## Evidencias
 
-- Capturas de las principales pantallas.
+- Capturas de las principales pantallas: [Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - Video de recorrido de la aplicación.
-- Repositorio del proyecto.
-- Documentación correspondiente al Sprint.
+- Repositorio del proyecto: [Github mano-a-mano](https://github.com/devcordoba/mano-a-mano-mobile-security-testing)
+- Documentación correspondiente al Sprint (Actual Wiki)
 
 ---
 
@@ -492,9 +492,9 @@ Las acciones definidas serán utilizadas como referencia durante la planificaci�
 
 Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
 
-- Capturas de las diferentes pantallas:
-- Evidencias de navegación:
-- Evidencias del traspaso de información entre `Activities`:
+- Capturas de las diferentes pantallas: [Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
+- Evidencias de navegación: [Ver video](url)
+- Evidencias del traspaso de información entre `Activities`: Dentro de [Capturas]([Ir a Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)) revisar Paso de info de Login a Main 1.png y Paso de info de Login a Main 2.png
 - Video de recorrido de la aplicación:
 - Testing: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - Documentación de las decisiones de ciberseguridad: [Ir a apartado Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
