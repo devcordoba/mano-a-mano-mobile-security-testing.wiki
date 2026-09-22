@@ -13,4 +13,3 @@
 
 **Evidencia:**
 
-En la Issue se registraron las estimaciones individuales de cada integrante, la discusión de las historias de usuario, el consenso final y la estimación utilizada para actualizar el GitHub Projects.
