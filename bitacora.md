@@ -6,7 +6,7 @@
 
 **Issue de registro:** [Ceremonia - Planning Poker - Evidencia 5 - Sprint 1](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/75)
 
-**Herramienta utilizada:** [Planning Poker / herramienta utilizada](PEGAR-LINK-SI-CORRESPONDE)
+**Herramienta utilizada:** ![Evidencia Planning Poker](./ruta-de-la-imagen)
 
 **Evidencia:**
 
