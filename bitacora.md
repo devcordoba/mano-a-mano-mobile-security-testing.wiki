@@ -1,5 +1,4 @@
-bitacora
-#Bitácora
+# Bitácora
 
 
 ## Planning Poker - Sprint 1
