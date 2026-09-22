@@ -1,3 +1,7 @@
+bitacora
+#Bitácora
+
+
 ## Planning Poker - Sprint 1
 
 **Ceremonia:** Planning Poker  
