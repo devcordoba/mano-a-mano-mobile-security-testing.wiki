@@ -36,7 +36,7 @@ Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto 
 ## Secciones
 
 - [Documento IEEE 830](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830)
-- [Plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Plan-de-seguridad)
+- [Plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
 - [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - [Capturas de la App](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - [Video del funcionamiento de la App](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
@@ -511,7 +511,7 @@ Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
 - Evidencias del traspaso de información entre `Activities`: Dentro de [Capturas](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing) revisar Paso de info de Login a Main 1.png y Paso de info de Login a Main 2.png
 - Video de recorrido de la aplicación: [Ver video](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - Testing: [Ir a apartado Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
-- Documentación de las decisiones de ciberseguridad: [Ir a plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Plan-de-seguridad)
+- Documentación de las decisiones de ciberseguridad: [Ir a plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
 - Issues y Tasks correspondientes al trabajo realizado: [Tablero Kanban](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/projects)
 
 ## Estado del Sprint
