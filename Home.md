@@ -36,13 +36,17 @@ Esta Wiki contiene la documentación correspondiente al desarrollo del proyecto 
 ## Secciones
 
 - [Documento IEEE 830](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830)
-- [Plan de seguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
+- [Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
 - [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
+- [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
+- [Enlaces y accesos externos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
+- [Bitácora / Planning Poker](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
 - [Capturas de la App](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
-- [Video del funcionamiento de la App](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
+- [Video Sprint 1 (navegación)](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - [Tablero Kanban](https://github.com/orgs/devcordoba/projects/19)
-- [Wiki del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki)
+- [Milestone Sprint 2](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)
 - [Repositorio del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/)
+- API desplegada: https://mano-a-mano-deploy.vercel.app/
 
 ---
 
@@ -521,3 +525,217 @@ Como evidencia del trabajo realizado durante el Sprint 1 se incluyen:
 **Observaciones:** Se generaron las pantallas necesarias y base sólida para implementar conexión CRUD, base de datos y una app funcional planificada para el Sprint 2.
 
 El incremento desarrollado durante este Sprint constituye la base sobre la cual se implementarán las funcionalidades completas de **Mano a Mano** durante el Sprint 2.
+
+
+---
+
+# Sprint 2 - Aplicación funcional, integrada (Evidencia 3)
+
+**Período:** desde el cierre del Sprint 1 hasta el **13/10/2026 – 23:59**  
+**Milestone:** [Sprint 2 - Aplicación funcional, integrada](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)  
+**Importante ABP:** solo se corrige lo publicado en la rama **`main`**. Los avances en `develop` / `feature` / `release` deben integrarse a `main` mediante release antes del cierre.
+
+## Objetivo
+
+Entregar la aplicación móvil **conectada a la API REST**, con CRUD funcional (oportunidades/ofertas y usuarios/perfil), seguridad (JWT, contraseñas, roles, sesiones, HTTPS), calidad (testing automatizado + accesibilidad), documentación Wiki, release APK y videos.
+
+## Alcance desarrollado (incremento)
+
+### Aplicaciones móviles
+
+- Login / registro reales contra API (JWT).
+- Listado de oportunidades desde servidor.
+- Detalle y postulación.
+- Perfil de usuario.
+- Mensajes (lectura / respuesta / no leídos).
+- Contacto con envío persistido.
+- Panel organización: datos + CRUD de ofertas (crear, editar, pausar/activar, eliminar).
+- Política de contraseña robusta en registro.
+- Navegación coherente (incl. retorno a Inicio desde Login/Perfil sin sesión).
+- Mejoras de usabilidad / áreas táctiles (US15).
+
+### Testing
+
+- Planilla y casos TC-15…TC-28 + TC-SEC por integrante.
+- Automatización: AUT-UNIT (presente), AUT-NET / AUT-API / AUT-UI / AUT-SYS (issues y dependencias; completar suites/colección).
+- Accesibilidad: ACC-01 / ACC-02 + página [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad).
+
+### Ciberseguridad
+
+- Políticas actualizadas con frecuencia y responsables.
+- Interrelación con requerimientos del proyecto.
+- Casos SEC y video de auth/autorización (link pendiente de publicar).
+- Detalle en [Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad).
+
+### Proyecto II / Gitflow
+
+- Ramas: `main` ← `develop` ← `release/*` ← `feature/<integrante>-sprint2`.
+- Issues US/TK/TC/AUT/ACC/ceremonias en Milestone Sprint 2.
+- Kanban: https://github.com/orgs/devcordoba/projects/19
+- **Pendiente de cierre:** merge release → `main`, GitHub Release (APK/ZIP), README actualizado en `main`, IEEE830 actualizado.
+
+## User Stories del Sprint
+
+| US | Título |
+|---|---|
+| US06 | [#92](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/92) Login y sesión |
+| US07 | [#93](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/93) Oportunidades en Inicio |
+| US08 | [#94](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/94) Detalle y postulación |
+| US09 | [#95](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/95) Perfil |
+| US10 | [#96](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/96) Mensajes |
+| US11 | [#97](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/97) Contacto |
+| US12 | [#98](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/98) Organización y ofertas |
+| US13 | [#99](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/99) Contraseña segura |
+| US14 | [#100](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/100) Pruebas trazables |
+| US15 | [#101](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/101) Accesibilidad táctil |
+
+Cada US incluye **Criterios de Aceptación** y pasos de **Cómo probarlo** en el cuerpo del Issue.
+
+---
+
+# Planning – Sprint 2
+
+**Issue:** [#140](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/140)  
+**Fecha:** 16/09/2026  
+**Participantes:** Equipo de desarrollo  
+**Herramienta de estimación:** Planning Poker ([scrum-poker.org](https://scrum-poker.org)) — ver [Bitácora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
+
+## Objetivo del Sprint
+
+Integrar la app con la API, completar CRUD y flujos autenticados, automatizar pruebas por capas, cerrar accesibilidad y ciberseguridad, y publicar en `main` con release.
+
+## Trabajo seleccionado
+
+- US06–US15 y tareas TK40–TK59.
+- Requerimientos AUT-* y ACC-*.
+- Casos TC-15…TC-28 y TC-SEC-01…07.
+- Ceremonias Planning, Daily, Review, Retrospective.
+- Actualización Wiki, IEEE830, README, APK/Release.
+
+## Acuerdos
+
+- Seguir Gitflow: feature → release → develop → main (solo `main` para corrección).
+- Redactar US con criterios de aceptación claros (acción Retrospective Sprint 1).
+- Documentar evidencias en Testing y Ciberseguridad durante el Sprint, no solo al final.
+
+---
+
+# Daily – Sprint 2
+
+Registro resumido de dailies del equipo (ampliable con fechas adicionales).
+
+### Daily - 18/09/2026
+
+**Realizado:** Arranque integración API / login JWT; organización de ramas feature Sprint 2.  
+**Próximo:** Listado de oportunidades remotas; SessionManager.  
+**Impedimentos:** Coordinar URL de backend desplegado.
+
+### Daily - 25/09/2026
+
+**Realizado:** Avance en catálogo, detalle y postulación; perfil.  
+**Próximo:** Mensajes y contacto persistente.  
+**Impedimentos:** Ajustes de contratos API.
+
+### Daily - 02/10/2026
+
+**Realizado:** Mensajes, no leídos; panel organización / ofertas.  
+**Próximo:** Validación contraseñas; testing unitario; accesibilidad.  
+**Impedimentos:** Ninguno crítico.
+
+### Daily - 09/10/2026
+
+**Realizado:** Contacto API; fixes de navegación Perfil→Login; preparación tests y documentación.  
+**Próximo:** Completar AUT-NET/API/UI, Wiki Sprint 2, videos, merge a `main`, Release.  
+**Impedimentos:** Cierre de evidencias y release pendiente.
+
+### Daily - 12/10/2026
+
+**Realizado:** Actualización Issues (criterios ABP), Wiki Sprint 2 (Testing, Ciberseguridad, Accesibilidad, ceremonias).  
+**Próximo:** Ejecutar/completar automatización faltante, videos, APK, merge `main`.  
+**Impedimentos:** Entregables de evidencia aún abiertos (colección Postman, Espresso, video, Release).
+
+---
+
+# Sprint Review – Sprint 2
+
+**Issue:** [#141](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/141)  
+**Fecha:** 13/10/2026 (cierre Evidencia 3)  
+**Participantes:** Equipo de desarrollo  
+**Modalidad:** Virtual  
+**Duración:** ~45'
+
+## Incremento a demostrar
+
+1. Registro / login desde la app con JWT.
+2. Función protegida usando el token (perfil, mensajes o postulación).
+3. Listado y detalle de oportunidades reales.
+4. CRUD organización / ofertas.
+5. Contacto persistido.
+6. Contraseña robusta.
+7. Roles (voluntario vs organización).
+8. Estado de testing y accesibilidad.
+
+## Evidencias
+
+- Capturas Drive: [carpeta](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
+- Video demo grupal ≤ 3 min: _(completar enlace)_
+- Video ciberseguridad auth/autorización: _(completar enlace)_
+- API: https://mano-a-mano-deploy.vercel.app/
+- Repositorio: https://github.com/devcordoba/mano-a-mano-mobile-security-testing
+
+## Feedback y acuerdos
+
+- Completar merge a `main` y Release APK antes del límite de corrección.
+- Cerrar gaps de automatización documentados en Testing.md.
+- Mantener IEEE830 y README alineados al incremento.
+
+---
+
+# Sprint Retrospective – Sprint 2
+
+**Issue:** [#142](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/142)  
+**Fecha:** 13/10/2026  
+**Duración:** ~30'  
+**Idea Board:** _(completar enlace Ideaboardz, ejemplo de formato: https://ideaboardz.com/)_
+
+## ¿Qué funcionó bien?
+
+- Integración real con API y JWT en la app.
+- CRUD de organización/ofertas y flujos de voluntario.
+- Issues y Milestone Sprint 2 cargados con códigos US/TK/TC/AUT/ACC.
+- Dependencias de testing (JUnit, Mockito, MockWebServer, Espresso, Accessibility) en el módulo app.
+- Suite unitaria por encima del mínimo de 15 tests.
+
+## ¿Qué se puede mejorar?
+
+- Adelantar la automatización de red/UI/API (no dejarla al final).
+- Publicar evidencias (videos, planilla, matriz) en paralelo al desarrollo.
+- Integrar a `main` con releases más frecuentes (la corrección solo mira `main`).
+- Completar Informe de Accesibilidad con capturas Scanner/TalkBack.
+
+## Acciones de mejora
+
+| Acción | Responsable | Prioridad |
+|---|---|---|
+| Completar AUT-NET, AUT-API, AUT-UI y reportes | Testing + desarrollo | Alta |
+| Merge release → main + GitHub Release (APK) | Scrum Master + equipo | Alta |
+| Publicar videos demo y ciberseguridad | Todo el equipo | Alta |
+| Cerrar Accesibilidad.md con evidencias y bugs | Testing / ACC | Alta |
+| Actualizar IEEE830 y README en main | PO + equipo | Media |
+
+---
+
+# Evidencias generales del Sprint 2
+
+- Wiki Testing (Sprint 1 + Sprint 2): [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
+- Wiki Ciberseguridad: [Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
+- Wiki Accesibilidad: [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
+- Enlaces externos: [Enlaces y accesos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
+- Kanban: https://github.com/orgs/devcordoba/projects/19
+- Milestone: https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2
+
+## Estado del Sprint
+
+**Resultado:** En cierre (documentación Wiki y gestión de Issues actualizadas; falta cerrar entregables de `main`: Release APK, videos, suites AUT-NET/API/UI, planilla/matriz Drive).
+
+**Observación crítica ABP:** al momento de actualizar esta Wiki, el incremento funcional del Sprint 2 está integrado principalmente en **`develop`**. Debe realizarse el **release a `main`** para que la corrección lo considere.
