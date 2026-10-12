@@ -23,8 +23,40 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 
 ### Cuentas de prueba (solo demo docente – no secretos de producción)
 
-| Rol | Usuario | Contraseña demo | Notas |
-|---|---|---|---|
-| Demo | _(completar usuario seed)_ | _(indicar en README/Release, no pegar secretos de prod)_ | Usar cuenta de demostración del seed |
+Fuente: comando `seed_demo` del backend (`Backend/api/management/commands/seed_demo.py`).  
+**Contraseña común de todos los usuarios demo:** `Mano2026!`
 
-> No publicar tokens, `SECRET_KEY`, contraseñas de base de datos ni API keys en la Wiki.
+API: https://mano-a-mano-deploy.vercel.app/
+
+#### Voluntarios
+
+| Usuario | Contraseña | Nombre | Email | Notas |
+|---|---|---|---|---|
+| `ana_voluntaria` | `Mano2026!` | Ana Méndez | ana.mendez@email.com | Voluntaria (educación) |
+| `lucas_ayuda` | `Mano2026!` | Lucas Rivera | lucas.rivera@email.com | Voluntario (medio ambiente) |
+| `sofia_solidaria` | `Mano2026!` | Sofía López | sofia.lopez@email.com | Voluntaria (salud) |
+| `diego_mananas` | `Mano2026!` | Diego Sosa | diego.sosa@email.com | Voluntario (inclusión) |
+| `valentina_findes` | `Mano2026!` | Valentina Torres | valentina.torres@email.com | Voluntaria (animales/cultura) |
+| `marcos_tec` | `Mano2026!` | Marcos Vega | marcos.vega@email.com | Voluntario (tecnología/educación) |
+
+#### Organizaciones
+
+| Usuario | Contraseña | Organización | Email cuenta | Notas |
+|---|---|---|---|---|
+| `fundacion_manos` | `Mano2026!` | Fundación Manos Unidas | contacto@fundacionmanos.org.ar | CRUD de ofertas / educación |
+| `verde_urbano` | `Mano2026!` | Verde Urbano ONG | hola@verdeurbano.org | Medio ambiente |
+| `hospital_norte` | `Mano2026!` | Hospital Comunitario Norte | voluntarios@hospitalnorte.gob.ar | Salud |
+| `red_inclusion` | `Mano2026!` | Red Inclusión Buenos Aires | info@redinclusion.org.ar | Inclusión |
+| `refugio_patitas` | `Mano2026!` | Refugio Patitas | adopciones@refugiopatitas.org | Animales |
+| `cultura_barrio` | `Mano2026!` | Cultura en Barrio | proyectos@culturabarrio.art | Cultura y arte |
+
+#### Resumen rápido para login en la app
+
+| Para probar… | Entrar con |
+|---|---|
+| Flujo voluntario (perfil, postularse, mensajes) | `ana_voluntaria` / `Mano2026!` |
+| Flujo organización (CRUD ofertas) | `fundacion_manos` / `Mano2026!` |
+| Otro voluntario | `lucas_ayuda` / `Mano2026!` |
+
+> Estas credenciales son **solo de demo/seed** para docentes y pruebas.  
+> No publicar tokens, `SECRET_KEY`, contraseñas de base de datos ni API keys de producción en la Wiki.
