@@ -576,10 +576,9 @@ El trabajo abarcó la autenticación y la gestión de sesión, los flujos de vol
 
 ### Testing
 
-- Plan de pruebas Sprint 2 (ver página Testing).
-- Casos de seguridad
+- Plan de Pruebas formal IEEE 829 y planilla (una hoja por módulo): ver página [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing) (solo enlaces a Docs/Sheets; los casos arrancan en Pendiente).
 - Suite unitaria JVM y dependencias Mockito, MockWebServer, Espresso y Accessibility.
-- Matriz de trazabilidad.
+- En Kanban/Issues de defectos: solo bugs detectados.
 
 ### Ciberseguridad
 
@@ -828,8 +827,8 @@ Al finalizar el Sprint se espera contar con una aplicación Android que autentiq
 
 **Próximo trabajo:**
 
-- Issues AUT/ACC y documentación Wiki.
-- Casos TC y TC-SEC.
+- Documentación Wiki (Testing solo con enlaces a Docs/Sheets).
+- Casos en planilla formal (Pendiente hasta evidencia).
 - Preparación de Review y Release.
 
 **Impedimentos:**

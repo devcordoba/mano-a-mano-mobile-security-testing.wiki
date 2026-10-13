@@ -34,7 +34,7 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 
 **Responsables:** Kevin Agustín Astrada, Lanfranco Darel Caballero.
 
-**Evidencia en producto:** US13, TC-20, TC-SEC-03 · validación en Registro (app) y reglas del backend.
+**Evidencia en producto:** US13 · validación en Registro (app) y reglas del backend · casos SEC en planilla formal.
 
 ---
 
@@ -48,7 +48,7 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 
 **Responsables:** Lanfranco Darel Caballero, Tomás Huespe (prueba API 401).
 
-**Evidencia:** US06, TC-15, TC-SEC-01, TC-SEC-06 · `RetrofitClient` + `SessionManager` en la app · endpoints JWT en Django.
+**Evidencia:** US06 · `RetrofitClient` + `SessionManager` en la app · endpoints JWT en Django · casos SEC en planilla formal.
 
 ---
 
@@ -62,7 +62,7 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 
 **Responsables:** Lucas Monzón, Gonzalo Quiroga.
 
-**Evidencia:** US09, US12, TC-SEC-04 · paneles según rol en la app.
+**Evidencia:** US09, US12 · paneles según rol en la app · casos SEC en planilla formal.
 
 ---
 
@@ -76,7 +76,7 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 
 **Responsables:** Ivo Konstantinow, Gonzalo Quiroga.
 
-**Evidencia:** US06, TC-16, TC-SEC-02, TC-SEC-05.
+**Evidencia:** US06 · cierre de sesión y bloqueo de Perfil/Mensajes sin sesión · casos SEC en planilla formal.
 
 ---
 
@@ -124,7 +124,7 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 
 **Frecuencia:** En pruebas de regresión de seguridad.
 
-**Responsables:** Kevin Agustín Astrada (TC-SEC-07).
+**Responsables:** Kevin Agustín Astrada.
 
 ---
 
@@ -153,19 +153,11 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 
 ---
 
-## 4. Casos de prueba de seguridad (1 por integrante)
+## 4. Casos de prueba de seguridad
 
-| Código | Issue | Responsable | Política |
-|---|---|---|---|
-| TC-SEC-01 | [#153](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/153) | Lanfranco Darel Caballero | P2 |
-| TC-SEC-02 | [#154](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/154) | Gonzalo Quiroga | P4 |
-| TC-SEC-03 | [#155](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/155) | Tomás Huespe | P1 |
-| TC-SEC-04 | [#156](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/156) | Lucas Monzón | P3 |
-| TC-SEC-05 | [#157](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/157) | Ivo Konstantinow | P4 |
-| TC-SEC-06 | [#158](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/158) | Gabriel Natale | P2 |
-| TC-SEC-07 | [#159](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/159) | Kevin Agustín Astrada | P8 |
+Los casos de seguridad (login JWT, sesión, roles, contraseña robusta, errores sin secretos, etc.) se planifican y registran en la **planilla formal** (Google Sheets, hoja de seguridad / módulos Login–Registro–Perfil–Organización), no como issues `#TC-*` en el Kanban.
 
-Frecuencia de ejecución: **antes de cada entrega** y registro de resultado en la Planilla / evidencias.
+Frecuencia de ejecución: **antes de cada entrega**. Resultado y evidencia solo en la planilla (estado Pendiente hasta ejecutar). Si un caso falla, se abre un Issue con label `bug`.
 
 ---
 
@@ -191,8 +183,8 @@ Completar con enlaces reales al cerrar:
 
 - [x] Políticas con frecuencia y responsables en Wiki
 - [x] Relación requerimientos ↔ políticas
-- [x] Issues TC-SEC por integrante
+- [ ] Casos SEC en planilla formal (Pendiente → ejecutar con evidencia)
 - [ ] Video auth/autorización publicado y linkeado
 - [ ] Evidencias de logs (sin secretos)
-- [ ] Pruebas SEC ejecutadas con resultado
-- [ ] Merge a `main` + Release
+- [ ] Pruebas SEC ejecutadas con resultado en la planilla
+- [x] Merge a `main` + Release v1.0
