@@ -6,7 +6,7 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 |---|---|---|
 | Repositorio app móvil | https://github.com/devcordoba/mano-a-mano-mobile-security-testing | Organización `devcordoba` |
 | Repositorio backend / web | https://github.com/devcordoba/mano-a-mano | API Django + frontend web |
-| API / backend desplegado | https://mano-a-mano-deploy.vercel.app/ | Usado por la app (`MANO_API_BASE_URL` en debug) |
+| API / backend desplegado | https://mano-a-mano-deploy.vercel.app/ ||
 | Tablero Kanban | https://github.com/orgs/devcordoba/projects/19 | Product Backlog → Done |
 | Documento IEEE 830 | [Drive / Docs](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830) | Permisos de lectura/comentarios |
 | Plan de seguridad (Word/PDF) | https://drive.google.com/file/d/1ziQ4INJLEOa_cm9IDy8VsdISjEwFRVrq/view | Lectura |
