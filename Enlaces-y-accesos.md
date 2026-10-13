@@ -21,9 +21,10 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 | Idea Board Retrospectiva Sprint 2 | _(completar Ideaboardz)_ | Público sin registro |
 | Maqueta Figma (referencia) | https://www.figma.com/community/file/1222572972305353157 | Comunidad |
 
-### Cuentas de prueba (solo demo docente – no secretos de producción)
 
-Fuente: comando `seed_demo` del backend (`Backend/api/management/commands/seed_demo.py`).  
+### Cuentas de prueba (solo demo)
+
+
 **Contraseña común de todos los usuarios demo:** `Mano2026!`
 
 API: https://mano-a-mano-deploy.vercel.app/
@@ -49,14 +50,3 @@ API: https://mano-a-mano-deploy.vercel.app/
 | `red_inclusion` | `Mano2026!` | Red Inclusión Buenos Aires | info@redinclusion.org.ar | Inclusión |
 | `refugio_patitas` | `Mano2026!` | Refugio Patitas | adopciones@refugiopatitas.org | Animales |
 | `cultura_barrio` | `Mano2026!` | Cultura en Barrio | proyectos@culturabarrio.art | Cultura y arte |
-
-#### Resumen rápido para login en la app
-
-| Para probar… | Entrar con |
-|---|---|
-| Flujo voluntario (perfil, postularse, mensajes) | `ana_voluntaria` / `Mano2026!` |
-| Flujo organización (CRUD ofertas) | `fundacion_manos` / `Mano2026!` |
-| Otro voluntario | `lucas_ayuda` / `Mano2026!` |
-
-> Estas credenciales son **solo de demo/seed** para docentes y pruebas.  
-> No publicar tokens, `SECRET_KEY`, contraseñas de base de datos ni API keys de producción en la Wiki.
