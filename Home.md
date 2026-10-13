@@ -529,23 +529,19 @@ El incremento desarrollado durante este Sprint constituye la base sobre la cual 
 
 # Sprint 2 - Aplicación funcional, integrada
 
-**Período:** Sprint 2 - Evidencia 3  
-**Cierre:** **13/10/2026 - 23:59**  
+**Período:** Sprint 2
+**Cierre:** **14/10/2026
 **Milestone:** [Sprint 2 - Aplicación funcional, integrada](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)
 
-**Objetivo:** Integrar la aplicación móvil con la API REST, completar autenticación JWT, CRUD, mensajería, contacto persistente, seguridad, testing automatizado y accesibilidad, dejando el incremento listo para publicación en `main`.
+**Objetivo:** Integrar la aplicación móvil con la API REST, completar autenticación JWT, CRUD, mensajería, contacto, persistencia, seguridad, testing automatizado y criterios de usabilidad/accesibilidad; crear una release pública.
 
 ---
 
 ## Descripción
 
-Durante este Sprint se desarrolló el **incremento funcional de Mano a Mano**, conectando la aplicación Android con el backend Django desplegado y reemplazando los datos de ejemplo del Sprint 1 por información real obtenida desde la API.
+Durante este Sprint se desarrolló el **incremento funcional de Mano a Mano**, conectando la aplicación Android con el backend Django y reemplazando los datos de ejemplo del Sprint 1 por información real obtenida desde la API.
 
-El trabajo abarcó la autenticación y la gestión de sesión, los flujos de voluntario y de organización, la persistencia remota, las validaciones de seguridad en el cliente, la preparación de la pirámide de pruebas y el registro de las ceremonias Scrum correspondientes a la Evidencia 3.
-
-La API utilizada por la app en debug es:
-
-https://mano-a-mano-deploy.vercel.app/
+El trabajo abarcó la autenticación y la gestión de sesión, los flujos de voluntario y de organización, la persistencia remota, las validaciones de seguridad en el cliente, la preparación de la pirámide de pruebas.
 
 ---
 
@@ -553,7 +549,7 @@ https://mano-a-mano-deploy.vercel.app/
 
 ### Integración y persistencia
 
-- Configuración de Retrofit / OkHttp con URL base por `BuildConfig`.
+- Configuración de Retrofit / OkHttp con URL base (Backend desplegado).
 - Interceptor que agrega el token JWT en las solicitudes autenticadas.
 - `SessionManager` para guardar y limpiar la sesión local.
 - Obtención de oportunidades, causas y tipos de actividad desde el servidor.
@@ -576,32 +572,25 @@ https://mano-a-mano-deploy.vercel.app/
 - Bandeja de mensajes, respuesta e indicador de no leídos.
 - Formulario de Contacto persistido en el backend.
 - Panel de organización: alta/edición de datos y CRUD de ofertas (crear, editar, pausar/activar, eliminar, imagen).
-- Panel de ayuda y recursos multimedia (imágenes) en la aplicación.
+- Panel de ayuda y recursos multimedia en la aplicación.
 
 ### Testing
 
-- Plan de pruebas ampliado para el Sprint 2 (ver página Testing).
-- Casos de prueba funcionales TC-15 a TC-28.
-- Casos de seguridad TC-SEC-01 a TC-SEC-07 (uno por integrante).
-- Suite unitaria JVM (más de 15 tests) y dependencias Mockito, MockWebServer, Espresso y Accessibility.
-- Issues AUT-UNIT, AUT-NET, AUT-API, AUT-UI, AUT-SYS y ACC en el Milestone.
-- Matriz de trazabilidad US → TC → test automatizado → resultado → bug (enlace en Enlaces y accesos / planilla).
+- Plan de pruebas Sprint 2 (ver página Testing).
+- Casos de seguridad
+- Suite unitaria JVM y dependencias Mockito, MockWebServer, Espresso y Accessibility.
+- Matriz de trazabilidad.
 
 ### Ciberseguridad
 
-- Actualización de políticas con frecuencia de revisión y responsables.
-- Autenticación JWT y autorización por roles comprobadas desde la app.
+- Autenticación JWT y autorización por roles desde la app.
 - Control de sesiones y mensajes de error sin exponer secretos.
 - Comunicación HTTPS con el backend desplegado.
 - Documentación en la sección Ciberseguridad de la Wiki.
-- Video explicativo de autenticación y autorización (enlace en Enlaces y accesos).
 
 ### Accesibilidad y usabilidad
 
-- Ampliación de áreas táctiles y mejora de foco en controles principales (US15).
-- Auditoría prevista con Accessibility Scanner, TalkBack y AccessibilityChecks.
-- Informe y checklist en la página Accesibilidad.
-- Issues ACC-01 y ACC-02 en el Milestone.
+- Auditoría con Accessibility Scanner, TalkBack y AccessibilityChecks. (Ver sección accesibilidad)
 
 ### Diseño e identidad visual
 
@@ -617,7 +606,7 @@ Se mantuvo la identidad visual definida en el Sprint 1 (logo, paleta, tipografí
 - **Contacto** (envío persistido)
 - **Perfil**
 - **Mensajes**
-- **Panel usuario / Panel organización** (CRUD ofertas)
+- **Panel usuario / Panel organización**
 - **Ayuda**
 
 ---
@@ -626,7 +615,7 @@ Se mantuvo la identidad visual definida en el Sprint 1 (logo, paleta, tipografí
 
 Al finalizar el Sprint 2 se obtuvo una versión de la aplicación móvil **integrada con la API**, capaz de autenticar usuarios, consultar y gestionar datos remotos, y ofrecer los flujos principales de voluntario y organización.
 
-El incremento permite demostrar registro o login, uso del token en una función protegida, listado real de oportunidades, postulación, mensajes, contacto, CRUD de ofertas y las bases de testing y ciberseguridad documentadas en la Wiki.
+El incremento permite demostrar registro o login, uso del token en una función protegida, listado real de oportunidades, postulación, mensajes, contacto, CRUD y las bases de testing y ciberseguridad documentadas en la Wiki.
 
 
 ## Evidencias
@@ -646,7 +635,7 @@ El incremento permite demostrar registro o login, uso del token en una función 
 
 ## Objetivo del Sprint
 
-El objetivo definido para el Sprint 2 fue entregar la aplicación móvil integrada con el backend, con autenticación JWT, CRUD, mensajería, contacto, seguridad aplicada, pruebas por capas y documentación de ceremonias para la Evidencia 3.
+El objetivo definido para el Sprint 2 fue entregar la aplicación móvil integrada con el backend, con autenticación JWT, CRUD, mensajería, contacto, seguridad aplicada, pruebas.
 
 ## Trabajo seleccionado
 
@@ -659,17 +648,16 @@ Durante la planificación se seleccionaron las User Stories del Sprint 2:
 - **US10** - Leer y responder mensajes ([#96](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/96))
 - **US11** - Enviar consulta desde Contacto ([#97](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/97))
 - **US12** - Administrar organización y ofertas ([#98](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/98))
-- **US13** - Contraseña segura al registrarse ([#99](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/99))
-- **US14** - Pruebas listas y trazables ([#100](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/100))
-- **US15** - Botones cómodos de tocar / accesibilidad ([#101](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/101))
+- **US13** - Registro y login seguro ([#99](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/99))
+- **US14** - Pruebas ([#100](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/100))
+- **US15** - Accesibilidad ([#101](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/101))
 
-Las User Stories se descompusieron en Tasks TK40-TK59 y se complementaron con Issues AUT-*, ACC-*, TC y ceremonias.
 
-**Planning Poker:** registrado en la [Bitácora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora) · Issue [#140](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/140)
+**Planning Poker:** registrado en la [Bitácora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
 
 ## Sprint Backlog
 
-El Sprint Backlog está compuesto por las User Stories, Tasks, casos de prueba, requerimientos de automatización/accesibilidad y ceremonias del Milestone Sprint 2.
+El Sprint Backlog está compuesto por las User Stories del Milestone Sprint 2.
 
 Cada elemento se gestiona con Issues en el repositorio de la app móvil y se visualiza en el Kanban (Product Backlog, To Do, In Progress, Testing QA, Done).
 
@@ -680,12 +668,12 @@ Para la planificación se consideraron:
 - Alcance de la Evidencia 3 (app integrada, CRUD, seguridad, testing, Wiki, release).
 - Dependencia de la API desplegada y de los contratos Django.
 - Acciones de mejora salidas de la Retrospective del Sprint 1 (criterios de aceptación claros, pruebas durante el desarrollo, documentación continua).
-- Obligación de publicar el incremento en `main` para la corrección.
+- Obligación de publicar el incremento en `main`.
 - Distribución de trabajo entre integrantes (features por desarrollador y casos SEC por persona).
 
 ## Objetivo del incremento
 
-Al finalizar el Sprint se esperaba contar con una aplicación Android que autentique usuarios con JWT, consuma y persista datos reales, permita CRUD de ofertas para organizaciones, ofrezca mensajes y contacto, y deje documentadas las pruebas, la ciberseguridad y las ceremonias Scrum.
+Al finalizar el Sprint se espera contar con una aplicación Android que autentique usuarios con JWT, consuma y persista datos reales, permita CRUD, una forma de contacto, multimedia.
 
 ---
 
@@ -900,7 +888,6 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android que autent
 # Sprint Review
 
 **Sprint:** Sprint 2  
-**Issue:** [#141](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/141)  
 **Participantes:** Equipo de desarrollo  
 **Fecha:** 13/10/2026  
 **Duración:** 45'  
@@ -940,21 +927,6 @@ Se verifican los recorridos principales:
 6. Organización: publicar / pausar oferta.
 7. Intento fallido de login y rechazo de contraseña débil.
 
-El incremento cumple el objetivo funcional del Sprint 2; el cierre administrativo (main, APK, videos) queda como acuerdo de entrega.
-
-## Feedback recibido
-
-- Priorizar la publicación en `main` porque es la única rama de corrección.
-- Completar evidencias de automatización de red/UI/API y Scanner/TalkBack.
-- Mantener IEEE830 y planilla de Test Cases alineados al incremento.
-- Incluir en el video grupal a todo el equipo y no superar los 3 minutos.
-
-## Decisiones y acuerdos
-
-- Realizar release `develop` → `main` con APK adjunto en GitHub Releases.
-- Publicar en Wiki los links definitivos de videos, planilla Sprint 2, matriz e Ideaboardz.
-- Dejar Issues AUT/ACC en Testing (QA) hasta tener reportes en verde o justificación documentada.
-- Conservar el formato de US con Criterios de Aceptación + pasos de prueba.
 
 ## Evidencias
 
@@ -970,7 +942,6 @@ El incremento cumple el objetivo funcional del Sprint 2; el cierre administrativ
 # Sprint Retrospective
 
 **Sprint:** Sprint 2  
-**Issue:** [#142](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/142)  
 **Participantes:** Equipo de desarrollo  
 **Fecha:** 13/10/2026  
 **Duración:** 30'  
@@ -979,12 +950,12 @@ El incremento cumple el objetivo funcional del Sprint 2; el cierre administrativ
 
 ## Objetivo
 
-Analizar el desarrollo del Sprint 2, identificar prácticas efectivas, detectar dificultades y definir acciones concretas de mejora hacia la defensa del proyecto.
+Analizar el desarrollo del Sprint 2, identificar prácticas efectivas, detectar dificultades y definir acciones concretas de mejora.
 
 ## ¿Qué funcionó bien?
 
 - Se logró la integración real con la API y el uso de JWT desde la app.
-- Se implementaron los flujos de voluntario y el CRUD de organización/ofertas.
+- Se implementaron los flujos de voluntario y CRUD'S como el de organización/ofertas.
 - El equipo trabajó con ramas feature por integrante y releases hacia develop.
 - Se cargaron Issues US/TK/TC en el Milestone Sprint 2.
 - La Wiki quedó organizada por Testing, Ciberseguridad, Accesibilidad y enlaces externos.
@@ -999,11 +970,8 @@ Analizar el desarrollo del Sprint 2, identificar prácticas efectivas, detectar 
 | Acción | Responsable | Prioridad |
 |---|---|---|
 | Completar AUT-NET, AUT-API, AUT-UI y adjuntar reportes | Testing + desarrollo | Alta |
-| Release a `main` + APK en GitHub Releases | Scrum Master + equipo | Alta |
-| Publicar videos demo y ciberseguridad; pegar links en Wiki | Todo el equipo | Alta |
-| Cerrar Accesibilidad.md con evidencias y bugs/justificación | Testing / ACC | Alta |
-| Actualizar IEEE830, planilla Sprint 2 y matriz de trazabilidad | PO + testing | Media |
-| Crear Ideaboardz definitivo y reemplazar el enlace placeholder | Scrum Master | Media |
+| Publicar videos demo y ciberseguridad | Todo el equipo | Alta |
+| Cerrar Accesibilidad con evidencias y bugs/justificación | Testing / ACC | Alta |
 
 ## Resultado de la Retrospective
 
