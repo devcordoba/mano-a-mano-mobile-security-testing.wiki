@@ -628,15 +628,6 @@ Al finalizar el Sprint 2 se obtuvo una versión de la aplicación móvil **integ
 
 El incremento permite demostrar registro o login, uso del token en una función protegida, listado real de oportunidades, postulación, mensajes, contacto, CRUD de ofertas y las bases de testing y ciberseguridad documentadas en la Wiki.
 
-## Fuera del alcance inmediato / pendientes de cierre de evidencia
-
-Los siguientes puntos forman parte del cierre formal de la Evidencia 3 y se gestionan en paralelo a la documentación:
-
-- Publicación del incremento en la rama **`main`** mediante release (única rama considerada para corrección).
-- GitHub Release con APK/ZIP descargable.
-- Video demo grupal (máximo 3 minutos) y video de ciberseguridad.
-- Completar suites AUT-NET / AUT-API / AUT-UI y evidencias Scanner/TalkBack en Drive.
-- Actualización final del IEEE830 y de la planilla de Test Cases Sprint 2 en Drive.
 
 ## Evidencias
 
@@ -645,7 +636,7 @@ Los siguientes puntos forman parte del cierre formal de la Evidencia 3 y se gest
 - Ciberseguridad: [Wiki Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
 - Accesibilidad: [Wiki Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
 - Enlaces externos y accesos: [Enlaces y accesos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
-- README del repositorio: [README.md](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/blob/develop/README.md)
+- README del repositorio: [README.md](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/blob/main/README.md)
 - API: https://mano-a-mano-deploy.vercel.app/
 - Kanban: https://github.com/orgs/devcordoba/projects/19
 
@@ -995,18 +986,13 @@ Analizar el desarrollo del Sprint 2, identificar prácticas efectivas, detectar 
 - Se logró la integración real con la API y el uso de JWT desde la app.
 - Se implementaron los flujos de voluntario y el CRUD de organización/ofertas.
 - El equipo trabajó con ramas feature por integrante y releases hacia develop.
-- Se cargaron Issues US/TK/TC/AUT/ACC/ceremonias en el Milestone Sprint 2.
-- La suite unitaria superó el mínimo de 15 tests.
+- Se cargaron Issues US/TK/TC en el Milestone Sprint 2.
 - La Wiki quedó organizada por Testing, Ciberseguridad, Accesibilidad y enlaces externos.
 - Se corrigieron problemas de navegación (Perfil sin sesión) y de UX en formularios.
 
 ## ¿Qué se puede mejorar?
 
 - Adelantar la automatización de red, UI y colección Postman (no concentrarla al final).
-- Publicar capturas, planilla y videos en Drive de forma continua.
-- Integrar a `main` con mayor frecuencia para no acumular riesgo de entrega.
-- Completar el Informe de Accesibilidad con Scanner y TalkBack antes del límite.
-- Unificar criterios de DoD de Issues con el lenguaje de prueba del usuario final.
 
 ## Acciones de mejora
 
@@ -1021,7 +1007,7 @@ Analizar el desarrollo del Sprint 2, identificar prácticas efectivas, detectar 
 
 ## Resultado de la Retrospective
 
-El equipo reconoce como logro central la app integrada y usable con API real, y como principal riesgo el cierre administrativo de la evidencia (`main`, APK, videos y reportes). Las acciones definidas se ejecutan de inmediato para no quedar fuera de la fecha de corrección.
+El equipo reconoce como logro central la app integrada y usable con API real.
 
 ---
 
@@ -1041,6 +1027,6 @@ Como evidencia del trabajo realizado durante el Sprint 2 se incluyen:
 
 ## Estado del Sprint
 
-**Resultado:** **Completado a nivel de incremento funcional y documentación de ceremonias**
+**Resultado:** **Completado**
 
-**Observaciones:** La aplicación del Sprint 2 queda integrada con la API, con autenticación JWT, CRUD, mensajes, contacto y bases de testing/ciberseguridad documentadas. Para la corrección docente debe consolidarse el mismo incremento en la rama **`main`** con Release APK y los links finales de videos/planilla en la Wiki.
+**Observaciones:** La aplicación del Sprint 2 queda integrada con la API, con autenticación JWT, CRUD, mensajes, contacto y bases de testing/ciberseguridad documentadas.
