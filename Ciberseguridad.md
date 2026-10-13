@@ -159,10 +159,10 @@ Para cada política: descripción, monitoreo/auditoría, frecuencia y responsabl
 |---|---|---|---|
 | TC-SEC-01 | [#153](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/153) | Lanfranco Darel Caballero | P2 |
 | TC-SEC-02 | [#154](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/154) | Gonzalo Quiroga | P4 |
-| TC-SEC-03 | [#155](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/155) | Gabriel Natale | P1 |
+| TC-SEC-03 | [#155](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/155) | Tomás Huespe | P1 |
 | TC-SEC-04 | [#156](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/156) | Lucas Monzón | P3 |
 | TC-SEC-05 | [#157](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/157) | Ivo Konstantinow | P4 |
-| TC-SEC-06 | [#158](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/158) | Tomás Huespe | P2 |
+| TC-SEC-06 | [#158](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/158) | Gabriel Natale | P2 |
 | TC-SEC-07 | [#159](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/159) | Kevin Agustín Astrada | P8 |
 
 Frecuencia de ejecución: **antes de cada entrega** y registro de resultado en la Planilla / evidencias.
