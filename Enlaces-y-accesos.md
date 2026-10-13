@@ -7,8 +7,8 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 | Repositorio app móvil | https://github.com/devcordoba/mano-a-mano-mobile-security-testing | Organización `devcordoba` |
 | Repositorio backend / web | https://github.com/devcordoba/mano-a-mano | API Django + frontend web |
 | API / backend desplegado | https://mano-a-mano-deploy.vercel.app/ ||
-| Tablero Kanban | https://github.com/orgs/devcordoba/projects/19 | Product Backlog → Done |
-| Documento IEEE 830 | [Drive / Docs](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830) | Permisos de lectura/comentarios |
+| Tablero Kanban | https://github.com/orgs/devcordoba/projects/19 | |
+| Documento IEEE 830 | [Drive / Docs](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830) |  |
 | Plan de seguridad (Word/PDF) | https://drive.google.com/file/d/1ziQ4INJLEOa_cm9IDy8VsdISjEwFRVrq/view | Lectura |
 | Planilla Test Cases Sprint 1 | https://docs.google.com/spreadsheets/d/1uBMhdVY9GxsyJlR800rtxhWvceTuhLVBA418kNF3ubE/edit?usp=drive_link | Lectura |
 | Planilla Test Cases Sprint 2 | _(completar enlace Drive de la planilla actualizada con columnas Tipo / Capa / Automatizable / Herramienta / ID)_ | Lectura |
