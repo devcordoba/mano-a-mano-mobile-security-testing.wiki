@@ -74,12 +74,12 @@ El desarrollo se organiza mediante dos Sprints, cada uno asociado a un increment
 | Sprint | Evidencia | Período | Objetivo principal |
 |---|---|---|---|
 | **Sprint 0** |             |                      | Etapa inicial de análisis, diseño y preparación |
-| **Sprint 1** | Evidencia 2 | Hasta el **15/09 – 23:59** | Construcción de la base de la aplicación, interfaces y navegación |
-| **Sprint 2** | Evidencia 3 | Hasta el **13/10 – 23:59** | Integración con API, persistencia, funcionalidades y seguridad |
+| **Sprint 1** | Evidencia 2 | Hasta el **15/09 - 23:59** | Construcción de la base de la aplicación, interfaces y navegación |
+| **Sprint 2** | Evidencia 3 | Hasta el **13/10 - 23:59** | Integración con API, persistencia, funcionalidades y seguridad |
 
 ---
 
-# Sprint 0 – Análisis y planificación
+# Sprint 0 - Análisis y planificación
 
 El Sprint 0 corresponde a la etapa inicial de análisis, diseño y preparación del proyecto. En esta etapa se establecieron las bases necesarias para organizar el desarrollo de los Sprints posteriores.
 
@@ -529,8 +529,8 @@ El incremento desarrollado durante este Sprint constituye la base sobre la cual 
 
 # Sprint 2 - Aplicación funcional, integrada
 
-**Período:** Sprint 2 – Evidencia 3  
-**Cierre:** **13/10/2026 – 23:59**  
+**Período:** Sprint 2 - Evidencia 3  
+**Cierre:** **13/10/2026 - 23:59**  
 **Milestone:** [Sprint 2 - Aplicación funcional, integrada](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)
 
 **Objetivo:** Integrar la aplicación móvil con la API REST, completar autenticación JWT, CRUD, mensajería, contacto persistente, seguridad, testing automatizado y accesibilidad, dejando el incremento listo para publicación en `main`.
@@ -652,18 +652,18 @@ El objetivo definido para el Sprint 2 fue entregar la aplicación móvil integra
 
 Durante la planificación se seleccionaron las User Stories del Sprint 2:
 
-- **US06** – Iniciar sesión y mantener la cuenta abierta ([#92](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/92))
-- **US07** – Ver oportunidades publicadas en el inicio ([#93](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/93))
-- **US08** – Ver detalle y postularse ([#94](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/94))
-- **US09** – Ver datos de perfil ([#95](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/95))
-- **US10** – Leer y responder mensajes ([#96](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/96))
-- **US11** – Enviar consulta desde Contacto ([#97](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/97))
-- **US12** – Administrar organización y ofertas ([#98](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/98))
-- **US13** – Contraseña segura al registrarse ([#99](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/99))
-- **US14** – Pruebas listas y trazables ([#100](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/100))
-- **US15** – Botones cómodos de tocar / accesibilidad ([#101](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/101))
+- **US06** - Iniciar sesión y mantener la cuenta abierta ([#92](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/92))
+- **US07** - Ver oportunidades publicadas en el inicio ([#93](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/93))
+- **US08** - Ver detalle y postularse ([#94](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/94))
+- **US09** - Ver datos de perfil ([#95](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/95))
+- **US10** - Leer y responder mensajes ([#96](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/96))
+- **US11** - Enviar consulta desde Contacto ([#97](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/97))
+- **US12** - Administrar organización y ofertas ([#98](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/98))
+- **US13** - Contraseña segura al registrarse ([#99](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/99))
+- **US14** - Pruebas listas y trazables ([#100](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/100))
+- **US15** - Botones cómodos de tocar / accesibilidad ([#101](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/101))
 
-Las User Stories se descompusieron en Tasks TK40–TK59 y se complementaron con Issues AUT-*, ACC-*, TC y ceremonias.
+Las User Stories se descompusieron en Tasks TK40-TK59 y se complementaron con Issues AUT-*, ACC-*, TC y ceremonias.
 
 **Planning Poker:** registrado en la [Bitácora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora) · Issue [#140](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/140)
 
@@ -698,7 +698,7 @@ Al finalizar el Sprint se esperaba contar con una aplicación Android que autent
 
 **Realizado:**
 
-- Confirmación del alcance US06–US15.
+- Confirmación del alcance US06-US15.
 - Creación/actualización de Issues y Milestone Sprint 2.
 - Apertura de ramas `feature/<integrante>-sprint2`.
 - Definición de la URL del backend a utilizar en debug.
@@ -975,7 +975,7 @@ El incremento cumple el objetivo funcional del Sprint 2; el cierre administrativ
 **Fecha:** 13/10/2026  
 **Duración:** 30'  
 **Modalidad:** Virtual  
-**Idea Board:** [Ideaboardz – Sprint 2 Mano a Mano](https://ideaboardz.com/for/Sprint2ManoAMano/0000000) *(reemplazar por el tablero real del equipo al crear/compartir el enlace definitivo)*
+**Idea Board:** [Ideaboardz - Sprint 2 Mano a Mano](https://ideaboardz.com/for/Sprint2ManoAMano/0000000) *(reemplazar por el tablero real del equipo al crear/compartir el enlace definitivo)*
 
 ## Objetivo
 
