@@ -17,7 +17,7 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 | Video Sprint 1 (navegación) | https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link | Lectura |
 | Video demo Sprint 2 (≤ 3 min, todo el equipo) | _(completar)_ | Lectura |
 | Video ciberseguridad (auth/autorización) | _(completar)_ | Lectura |
-| Release APK / ZIP en GitHub Releases | _(crear Release en `main` al cierre)_ | Descarga pública |
+| Release APK / ZIP en GitHub Releases | https://github.com/devcordoba/mano-a-mano-mobile-security-testing/releases/download/v1.0/Mano-a-Mano-v1.0.apk | Descarga pública |
 | Idea Board Retrospectiva Sprint 2 | _(completar Ideaboardz)_ | Público sin registro |
 | Maqueta Figma (referencia) | https://www.figma.com/community/file/1222572972305353157 | Comunidad |
 
