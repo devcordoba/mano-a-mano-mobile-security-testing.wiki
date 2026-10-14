@@ -36,9 +36,8 @@ Las organizaciones podrán publicar oportunidades, gestionar postulaciones y com
 - [Documento IEEE 830](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830)
 - [Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
 - [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
-- [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
 - [Enlaces y accesos externos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
-- [Bitácora / Planning Poker](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
+- [Bitácora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
 - [Capturas de la App](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - [Video Sprint 1 (navegación)](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - [Tablero Kanban](https://github.com/orgs/devcordoba/projects/19)
@@ -576,8 +575,8 @@ El trabajo abarcó la autenticación y la gestión de sesión, los flujos de vol
 
 ### Testing
 
-- Plan de Pruebas formal IEEE 829 y planilla (una hoja por módulo): ver página [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing) (solo enlaces a Docs/Sheets; los casos arrancan en Pendiente).
-- Suite unitaria JVM y dependencias Mockito, MockWebServer, Espresso y Accessibility.
+- Plan de Pruebas formal IEEE 829: ver página [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing).
+- Suite unitaria JVM y dependencias Mockito, MockWebServer.
 - En Kanban/Issues de defectos: solo bugs detectados.
 
 ### Ciberseguridad
@@ -586,10 +585,6 @@ El trabajo abarcó la autenticación y la gestión de sesión, los flujos de vol
 - Control de sesiones y mensajes de error sin exponer secretos.
 - Comunicación HTTPS con el backend desplegado.
 - Documentación en la sección Ciberseguridad de la Wiki.
-
-### Accesibilidad y usabilidad
-
-- Auditoría con Accessibility Scanner, TalkBack y AccessibilityChecks. (Ver sección accesibilidad)
 
 ### Diseño e identidad visual
 
@@ -622,7 +617,6 @@ El incremento permite demostrar registro o login, uso del token en una función 
 - Capturas de pantallas: [Google Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - Testing: [Wiki Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - Ciberseguridad: [Wiki Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
-- Accesibilidad: [Wiki Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
 - Enlaces externos y accesos: [Enlaces y accesos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
 - README del repositorio: [README.md](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/blob/main/README.md)
 - API: https://mano-a-mano-deploy.vercel.app/
@@ -821,7 +815,7 @@ Al finalizar el Sprint se espera contar con una aplicación Android que autentiq
 **Realizado:**
 
 - Ampliación de tests unitarios (mensajes, oportunidades, formatos).
-- Incorporación/confirmación de dependencias Mockito, MockWebServer, Espresso, Accessibility.
+- Incorporación/confirmación de dependencias Mockito, MockWebServer.
 - Mejoras de botones y foco (US15).
 - Fix de retorno a Inicio al cancelar Login desde Perfil.
 
@@ -868,14 +862,14 @@ Al finalizar el Sprint se espera contar con una aplicación Android que autentiq
 **Realizado:**
 
 - Actualización de US/TK/TC/AUT/ACC con criterios y pasos de prueba.
-- Publicación de páginas Wiki: Testing Sprint 2, Ciberseguridad, Accesibilidad, Enlaces.
+- Publicación de páginas Wiki: Testing Sprint 2, Ciberseguridad, Enlaces.
 - Registro de ceremonias Planning, Review y Retrospective.
 - Actualización del README del repositorio con flujo Sprint 2.
 
 **Próximo trabajo:**
 
 - Review formal del incremento.
-- Retrospective e Idea Board.
+- Retrospective.
 - Merge a `main`, Release APK y links finales de videos/planilla.
 
 **Impedimentos:**
@@ -912,7 +906,7 @@ Durante la Review se presenta la versión funcional correspondiente al Sprint 2,
 - Uso del token en solicitudes protegidas.
 - Indicadores de carga y validaciones de formularios.
 - Avances de testing unitario y dependencias de automatización.
-- Documentación Wiki de Testing, Ciberseguridad y Accesibilidad.
+- Documentación Wiki de Testing, Ciberseguridad.
 
 ## Validación
 
@@ -944,8 +938,7 @@ Se verifican los recorridos principales:
 **Participantes:** Equipo de desarrollo  
 **Fecha:** 13/10/2026  
 **Duración:** 30'  
-**Modalidad:** Virtual  
-**Idea Board:** [Ideaboardz - Sprint 2 Mano a Mano](https://ideaboardz.com/for/Sprint2ManoAMano/0000000) *(reemplazar por el tablero real del equipo al crear/compartir el enlace definitivo)*
+**Modalidad:** Virtual 
 
 ## Objetivo
 
@@ -957,7 +950,7 @@ Analizar el desarrollo del Sprint 2, identificar prácticas efectivas, detectar 
 - Se implementaron los flujos de voluntario y CRUD'S como el de organización/ofertas.
 - El equipo trabajó con ramas feature por integrante y releases hacia develop.
 - Se cargaron Issues US/TK/TC en el Milestone Sprint 2.
-- La Wiki quedó organizada por Testing, Ciberseguridad, Accesibilidad y enlaces externos.
+- La Wiki quedó organizada por Testing, Ciberseguridad y enlaces externos.
 - Se corrigieron problemas de navegación (Perfil sin sesión) y de UX en formularios.
 
 ## ¿Qué se puede mejorar?
@@ -989,7 +982,7 @@ Como evidencia del trabajo realizado durante el Sprint 2 se incluyen:
 - Enlaces externos obligatorios: [Enlaces y accesos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
 - Issues y Tasks: [Milestone Sprint 2](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)
 - Tablero Kanban: https://github.com/orgs/devcordoba/projects/19
-- Bitácora / Planning Poker: [bitacora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
+- Bitácora: [bitacora](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/bitacora)
 
 ## Estado del Sprint
 
