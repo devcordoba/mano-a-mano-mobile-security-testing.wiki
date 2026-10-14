@@ -45,3 +45,30 @@
 # API (desde tests/api)
 newman run ManoAMano-API.postman_collection.json -e ManoAMano-Deploy.postman_environment.json -r cli,htmlextra
 ```
+
+# Justificación AUT-SYS-01 - UI Automator
+
+**Código:** AUT-SYS-01  
+**Issue:** https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues/151  
+**Fecha:** 13/10/2026  
+
+## Decisión
+
+**No se implementa un flujo UI Automator** en este incremento. Se documenta la justificación según el enunciado ABP (“si la app no tiene este tipo de interacción, se documenta la justificación en la planilla”).
+
+## Por qué no aplica
+
+1. La aplicación **no solicita en runtime** permisos peligrosos típicos (ubicación, cámara, notificaciones push del sistema) que generen un diálogo `PermissionController` del SO a automatizar.
+2. Los intents de Contacto (`mailto:` / `tel:`) abren apps externas; eso se valida **manualmente** (casos CON-03-N / CON-04-N) porque depende del emulador/dispositivo y no es un permiso runtime de la app.
+3. El costo de estabilizar resource-ids del sistema entre API levels supera el beneficio frente a los 3 flujos Espresso ya automatizados + casos manuales de contacto.
+
+## Mitigación
+
+| Riesgo | Mitigación |
+|---|---|
+| Regresión en mailto/tel | Casos manuales CON-03-N / CON-04-N en planilla |
+| Permisos futuros | Si se agrega cámara/ubicación, crear AUT-SYS-02 con `UiDevice` + Screen Object `PermissionDialog` |
+
+## Dependencia
+
+`androidx.test.uiautomator:uiautomator` permanece en `app/build.gradle` para cuando aplique.
