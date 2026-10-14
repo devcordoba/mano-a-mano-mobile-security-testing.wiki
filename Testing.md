@@ -19,10 +19,6 @@
 | Unitaria JVM | Validadores, sesión, mappers, formatos, errores HTTP | JUnit (+ Mockito donde aplica) | ≥ 15 (hay ~56) | Repetitivas, deterministas, baratas |
 | Integración de red | Parseo login/errores/timeouts sin red real | MockWebServer + Retrofit | ≥ 5 | Contrato cliente estable |
 | API externa | Contrato HTTP de endpoints que usa la app | Postman + Newman | 1 colección | Caja negra contra deploy |
-| UI instrumentada | 3 flujos críticos | Espresso + Screen Objects | 3 | Humo de navegación/negocio |
-| Sistema | Permisos / otras apps | UI Automator | 0 — ver justificación | La app no pide permisos peligrosos en runtime |
-| E2E Appium | APK como usuario final | Appium | Deseable / pendiente | Costo alto; smoke opcional |
-| Accesibilidad | WCAG 2.2 AA mobile + Android | AccessibilityChecks + Scanner + TalkBack | Ver Informe ACC | Calidad no funcional |
 
 
 ## 3. Cómo ejecutar las pruebas
