@@ -49,20 +49,3 @@
 # API (desde tests/api)
 newman run ManoAMano-API.postman_collection.json -e ManoAMano-Deploy.postman_environment.json -r cli,htmlextra
 ```
-
-## 4. Resultados
-
-| Suite | Último resultado | Evidencia |
-|---|---|---|
-| Unitarias | _(PEGAR: OK/FAIL + fecha)_ | _(link Drive o Actions)_ |
-| Cobertura | _(PEGAR %)_ | _(link HTML)_ |
-| MockWebServer | _(PEGAR)_ | _(incluido en unitarias)_ |
-| Newman / Postman | _(PEGAR)_ | _(HTML Newman)_ |
-| Espresso | _(PEGAR)_ | _(reporte Gradle)_ |
-| Accesibilidad | Ver Wiki Accesibilidad | Scanner + TalkBack |
-
-## 5. Accesibilidad
-
-- Informe: [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
-- Issues `accesibilidad`: https://github.com/devcordoba/mano-a-mano-mobile-security-testing/issues?q=label%3Aaccesibilidad
-- Criterio ATF: 0 errores en `AccessibilityChecks`; excepciones justificadas = bug
