@@ -27,4 +27,4 @@
 
 **Alcance estimado:** US06–US15 (login JWT, catálogo API, postulación, perfil, mensajes, contacto, organización/CRUD, seguridad de registro, testing, accesibilidad).
 
-**Evidencia:** Completar captura del Planning Poker en Drive y enlazar aquí.
+**Evidencia:** -
