@@ -983,10 +983,9 @@ El equipo reconoce como logro central la app integrada y usable con API real.
 Como evidencia del trabajo realizado durante el Sprint 2 se incluyen:
 
 - Capturas de pantallas y flujos: [Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
-- README actualizado con funcionalidades y flujo: [README.md](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/blob/develop/README.md)
-- Testing (plan, pirámide, TC, AUT): [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
+- README actualizado: [README.md](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/blob/develop/README.md)
+- Testing: [Testing](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Testing)
 - Ciberseguridad (políticas, SEC, JWT): [Ciberseguridad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Ciberseguridad)
-- Accesibilidad: [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad)
 - Enlaces externos obligatorios: [Enlaces y accesos](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Enlaces-y-accesos)
 - Issues y Tasks: [Milestone Sprint 2](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)
 - Tablero Kanban: https://github.com/orgs/devcordoba/projects/19
