@@ -163,19 +163,21 @@ Frecuencia de ejecución: **antes de cada entrega**. Resultado y evidencia solo 
 
 ## 5. Commits / PR de evidencia (participación)
 
-Completar con enlaces reales al cerrar:
+Enlaces reales publicados en **`main`** del repositorio de la app (y backend donde aplica). Demuestran participación en autenticación, sesión, roles, validación de contraseñas y pruebas asociadas.
 
-| Integrante | Commit / PR (app o backend) |
-|---|---|
-| Lanfranco Darel Caballero | _(completar)_ |
-| Gonzalo Quiroga | _(completar)_ |
-| Gabriel Natale | _(completar)_ |
-| Lucas Monzón | _(completar)_ |
-| Ivo Konstantinow | _(completar)_ |
-| Tomás Huespe | _(completar)_ |
-| Kevin Agustín Astrada | _(completar)_ |
+| Integrante | Commit / PR (evidencia) | Qué aporta a ciberseguridad |
+|---|---|---|
+| Lanfranco Darel Caballero | [PR #172](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/172) · [PR #168](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/168) · commit [`2b5af31`](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/commit/2b5af31) · [`a4fa2ae`](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/commit/a4fa2ae) · [`b880fbd`](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/commit/b880fbd) | Integración API REST + **JWT**; “mantener sesión”; login con mensajes seguros; registro con clave robusta; cierre de sesión → visitante; releases a `main` |
+| Gonzalo Quiroga | [PR #87](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/87) · [PR #166](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/166) · [PR #169](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/169) | Pruebas de **SessionManager** y errores HTTP (401/403); UI Login / accesibilidad; navegación sin Activities duplicadas |
+| Gabriel Natale | [PR #83](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/83) · [PR #85](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/85) · [PR #52](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/52) | Flujos de detalle/postulación vía API autenticada; tests de modelo; base de su feature en `main` |
+| Lucas Monzón | [PR #147](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/147) · [PR #84](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/84) | Paneles voluntario/organización (separación por **rol**); navegación Volver en paneles |
+| Ivo Konstantinow | [PR #82](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/82) · backend [`ae394f5`](https://github.com/devcordoba/mano-a-mano/commit/ae394f5) / mejoras login-registro | Entrega Sprint 2 app; mejoras de login/registro en backend (formularios y flujo de acceso) |
+| Tomás Huespe | [PR #41](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/41) · [PR #162](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/162) | Activity de **Registro** (base de alta de usuarios); release Sprint 2 en `main` |
+| Kevin Agustín Astrada | [PR #80](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/80) · commit [`77abb45`](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/commit/77abb45) · [PR #72](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/pull/72) | Validación de email y **contraseña robusta** en registro; Perfil (recurso protegido); navegación a Perfil |
 
-> ABP: la corrección solo considera lo publicado en **`main`**.
+**Colección API (contrato + 401/403):** carpeta [`tests/api/`](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/tree/main/tests/api) en `main` (Postman/Newman, header `Authorization: Bearer`).
+
+> ABP: la corrección solo considera lo publicado en **`main`**. Los links de esta tabla apuntan a PRs mergeados o commits alcanzables desde `main`.
 
 ---
 
