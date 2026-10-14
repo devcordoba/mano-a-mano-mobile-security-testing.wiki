@@ -10,18 +10,15 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 | Tablero Kanban | https://github.com/orgs/devcordoba/projects/19 | |
 | Documento IEEE 830 | [Drive / Docs](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Documento-IEEE-830) |  |
 | Plan de seguridad (Word/PDF) | https://drive.google.com/file/d/1ziQ4INJLEOa_cm9IDy8VsdISjEwFRVrq/view | Lectura |
-| Plan de Pruebas IEEE 829 (Docs/PDF) | _(pegar enlace Google Docs v1.0)_ | Lectura · documento formal |
-| Planilla Test Cases (una hoja por módulo) | _(pegar enlace Google Sheets v1.0; reemplaza planillas Sprint 1/2 sueltas)_ | Lectura · casos en Pendiente |
+| Plan de Pruebas IEEE 829 (Docs/PDF) | https://drive.google.com/drive/folders/1XJe9pmXjDZ7wgoNAfDap_Yj6ebKeTi1F?usp=sharing |
+| Planilla Test Cases Sprint 2 | Completar |
 | Planilla Test Cases Sprint 1 (histórica) | https://docs.google.com/spreadsheets/d/1uBMhdVY9GxsyJlR800rtxhWvceTuhLVBA418kNF3ubE/edit?usp=drive_link | Solo histórico; no usar para reentrega |
-| Matriz de Trazabilidad | _(completar enlace)_ | US → TC → Test automatizado → Resultado → Bug |
+| Matriz de Trazabilidad | https://docs.google.com/spreadsheets/d/1KsFpHyAU--gWrPhY0UA38BaTII74Xxm6/edit?usp=sharing&ouid=108788864342246431843&rtpof=true&sd=true |
 | Capturas App | https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing | Lectura |
 | Video Sprint 1 (navegación) | https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link | Lectura |
 | Video demo Sprint 2 (≤ 3 min, todo el equipo) | _(completar)_ | Lectura |
 | Video ciberseguridad (auth/autorización) | _(completar)_ | Lectura |
 | Release APK / ZIP en GitHub Releases | https://github.com/devcordoba/mano-a-mano-mobile-security-testing/releases/download/v1.0/Mano-a-Mano-v1.0.apk | Descarga pública |
-| Idea Board Retrospectiva Sprint 2 | _(completar Ideaboardz)_ | Público sin registro |
-| Maqueta Figma (referencia) | https://www.figma.com/community/file/1222572972305353157 | Comunidad |
-
 
 ### Cuentas de prueba (solo demo)
 
