@@ -5,7 +5,7 @@
 | Documento | Acceso |
 |---|---|
 | Plan de Pruebas IEEE 829 (Docs / PDF) | https://drive.google.com/drive/folders/1XJe9pmXjDZ7wgoNAfDap_Yj6ebKeTi1F?usp=sharing |
-| Planilla de Test Cases | Falta |
+| Planilla de Test Cases | https://docs.google.com/spreadsheets/d/1bYM9B_kyzSDDt-9H_QxVX2GxPG4dDW1vGQjHmeP1mgE/edit?usp=sharing |
 | Matriz de trazabilidad | https://docs.google.com/spreadsheets/d/1KsFpHyAU--gWrPhY0UA38BaTII74Xxm6/edit?usp=sharing&ouid=108788864342246431843&rtpof=true&sd=true |
 | Evidencias (capturas / videos / reportes) | [Carpeta Drive](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing) |
 | Informe de Accesibilidad | [Accesibilidad](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/wiki/Accesibilidad) |
