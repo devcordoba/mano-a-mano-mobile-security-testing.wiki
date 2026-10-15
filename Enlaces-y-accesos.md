@@ -16,8 +16,8 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 | Matriz de Trazabilidad | https://docs.google.com/spreadsheets/d/1KsFpHyAU--gWrPhY0UA38BaTII74Xxm6/edit?usp=sharing&ouid=108788864342246431843&rtpof=true&sd=true |
 | Capturas App | https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing | Lectura |
 | Video Sprint 1 (navegación) | https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link | Lectura |
-| Video demo Sprint 2 (≤ 3 min, todo el equipo) | _(completar)_ | Lectura |
-| Video ciberseguridad (auth/autorización) | _(completar)_ | Lectura |
+| Video Sprint 2 | https://drive.google.com/file/d/1TqeeJLJZ1GgW_1tUbmO_IbZX0pxPAfH6/view?usp=sharing |
+| Video ciberseguridad | falta |
 | Release APK / ZIP en GitHub Releases | https://github.com/devcordoba/mano-a-mano-mobile-security-testing/releases/download/v1.0/Mano-a-Mano-v1.0.apk | Descarga pública |
 
 ### Cuentas de prueba (solo demo)
