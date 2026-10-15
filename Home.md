@@ -41,7 +41,7 @@ Las organizaciones podrán publicar oportunidades, gestionar postulaciones y com
 - [Capturas de la App](https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing)
 - [Video Sprint 1 (navegación)](https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link)
 - [Video Sprint 2 (navegación)](https://drive.google.com/file/d/1TqeeJLJZ1GgW_1tUbmO_IbZX0pxPAfH6/view?usp=sharing)
-- [Video Cyberseguridad (validación)](https://drive.google.com/file/d/1FlRi9HGaYWLFUIWFMsyd5klEjGl4EIOr/view?usp=sharing)
+- [Video Ciberseguridad (validación)](https://drive.google.com/file/d/1FlRi9HGaYWLFUIWFMsyd5klEjGl4EIOr/view?usp=sharing)
 - [Tablero Kanban](https://github.com/orgs/devcordoba/projects/19)
 - [Milestone Sprint 2](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/milestone/2)
 - [Repositorio del proyecto](https://github.com/devcordoba/mano-a-mano-mobile-security-testing/)
