@@ -17,7 +17,7 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 | Capturas App | https://drive.google.com/drive/folders/1YjRzEcMS7n03S60pWMc-MJunL5j6ramy?usp=sharing | Lectura |
 | Video Sprint 1 (navegación) | https://drive.google.com/file/d/1EdbaQEW-LK48YrcuYD6zCrCFe5PcmbW2/view?usp=drive_link | Lectura |
 | Video Sprint 2 | https://drive.google.com/file/d/1TqeeJLJZ1GgW_1tUbmO_IbZX0pxPAfH6/view?usp=sharing |
-| Video ciberseguridad | falta |
+| Video ciberseguridad | https://drive.google.com/file/d/1FlRi9HGaYWLFUIWFMsyd5klEjGl4EIOr/view?usp=sharing |
 | Release APK / ZIP en GitHub Releases | https://github.com/devcordoba/mano-a-mano-mobile-security-testing/releases/download/v1.0/Mano-a-Mano-v1.0.apk | Descarga pública |
 
 ### Cuentas de prueba (solo demo)
