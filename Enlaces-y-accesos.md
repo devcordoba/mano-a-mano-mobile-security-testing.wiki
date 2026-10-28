@@ -4,6 +4,8 @@ Documentación de aplicaciones y servicios externos necesarios para visualizar o
 
 | Recurso | URL | Acceso / notas |
 |---|---|---|
+| Proyecto ABP | https://drive.google.com/file/d/1rK6CoBvWASmvzqwdLrKImmF-wPsdPo0k/view?usp=sharing |
+| Poster | https://docs.google.com/document/d/1AVKCfOFgvacJ2nmaBVaXg6PWZPtLdrvi/edit?usp=drive_web&ouid=108788864342246431843&rtpof=true |
 | Repositorio app móvil | https://github.com/devcordoba/mano-a-mano-mobile-security-testing | Organización `devcordoba` |
 | Repositorio backend / web | https://github.com/devcordoba/mano-a-mano | API Django + frontend web |
 | API / backend desplegado | https://mano-a-mano-deploy.vercel.app/ ||
